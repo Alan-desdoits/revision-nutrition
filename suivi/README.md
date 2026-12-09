@@ -25,11 +25,25 @@ Mis à jour à chaque passe d'intégration. Un document passe dans `documents/fi
 | Analyse des contraintes et caractéristiques d.docx | [contraintes-structure](../cours/contraintes-structure.html) | Intégré | Complète (texte et images) | [contraintes-structure.md](contraintes-structure.md) | 2026-10-30 |
 | Mémo valeurs nutritionnelles.pdf | [memo-valeurs](../cours/memo-valeurs.html) | Intégré | Complète (46 pages de tableaux) | [memo-valeurs.md](memo-valeurs.md) | 2026-10-30 |
 | Élaboration de plans alimentaires et de menus pour la restauration collective.docx | [menus-collectivite](../cours/menus-collectivite.html) | Intégré | Complète (texte et images) | [menus-collectivite.md](menus-collectivite.md) | 2026-11-13 |
-| Démarche HACCP appliquée à la restauration collective.docx | [haccp](../cours/haccp.html) | Intégré | Complète (texte et images) | [haccp.md](haccp.md) | 2026-11-13 |
+| Démarche HACCP appliquée à la restauration collective.docx | [haccp](../cours/haccp.html) | Intégré | Complète (texte et images) ; version redéposée identique | [haccp.md](haccp.md) | 2026-12-09 |
 | Démarche qualité et organisation de la sécurité sanitaire en restauration collective.docx | [demarche-qualite](../cours/demarche-qualite.html) | Intégré | Complète (texte et images) | [demarche-qualite.md](demarche-qualite.md) | 2026-11-13 |
-| Sécurité sanitaire et TIAC.docx | [tiac](../cours/tiac.html) | Intégré | Complète (texte et images) | [tiac.md](tiac.md) | 2026-11-13 |
+| Sécurité sanitaire et TIAC.docx | [tiac](../cours/tiac.html) | Intégré | Complète (texte et images) ; version redéposée identique | [tiac.md](tiac.md) | 2026-12-09 |
 | Les procédés de conservation des aliments.docx | [conservation](../cours/conservation.html) | Intégré | Complète (texte et images) | [conservation.md](conservation.md) | 2026-11-13 |
-| Toxicologie - comprendre et prévenir les risques chimiques.docx | [toxicologie](../cours/toxicologie.html) | Intégré | Complète (texte et images) | [toxicologie.md](toxicologie.md) | 2026-11-13 |
+| Toxicologie - comprendre et prévenir les risques chimiques.docx | [toxicologie](../cours/toxicologie.html) | Intégré | Complète (texte et images) ; version redéposée identique | [toxicologie.md](toxicologie.md) | 2026-12-09 |
+| Alimentation du sportif.docx | [sportif](../cours/sportif.html) | Intégré | Complète (texte et images) | [sportif.md](sportif.md) | 2026-12-09 |
+| Les régimes spécifiques.docx | [regimes-specifiques](../cours/regimes-specifiques.html) | Intégré | Complète (texte et images) | [regimes-specifiques.md](regimes-specifiques.md) | 2026-12-09 |
+| Troubles du comportement alimentaire.docx | [tca](../cours/tca.html) | Intégré | Contenu intégré, sauf détails à risque laissés de côté par prudence (à valider) | [tca.md](tca.md) | 2026-12-09 |
+| Réglementation en sécurité sanitaire.docx | [reglementation-sanitaire](../cours/reglementation-sanitaire.html) | Intégré | Complète (texte et images) | [reglementation-sanitaire.md](reglementation-sanitaire.md) | 2026-12-09 |
+| La nutrivigilance.docx | [nutrivigilance](../cours/nutrivigilance.html) | Intégré | Complète (texte et images) | [nutrivigilance.md](nutrivigilance.md) | 2026-12-09 |
+| Information et communication réglementaire.docx | [communication-reglementaire](../cours/communication-reglementaire.html) | Intégré | Complète (texte et images) | [communication-reglementaire.md](communication-reglementaire.md) | 2026-12-09 |
+| Acteurs du système alimentaire et dynamiques territoriales.docx | [acteurs-systeme](../cours/acteurs-systeme.html) | Intégré | Complète (texte et images) | [acteurs-systeme.md](acteurs-systeme.md) | 2026-12-09 |
+| Projets alimentaires de territoire.docx | [projets-territoire](../cours/projets-territoire.html) | Intégré | Complète (texte et images) | [projets-territoire.md](projets-territoire.md) | 2026-12-09 |
+| Choix des fournisseurs.docx | [fournisseurs](../cours/fournisseurs.html) | Intégré | Complète (texte et images) | [fournisseurs.md](fournisseurs.md) | 2026-12-09 |
+| Sensibilisation à la responsabilité sociétale des organisations.docx | [rso](../cours/rso.html) | Intégré | Complète (texte et images) | [rso.md](rso.md) | 2026-12-09 |
+| Analyse des besoins en formation en alimentation.docx | [besoins-formation](../cours/besoins-formation.html) | Intégré | Complète (texte et images) | [besoins-formation.md](besoins-formation.md) | 2026-12-09 |
+| Conception et animation dactions de formation.docx | [animer-formation](../cours/animer-formation.html) | Intégré | Complète (texte et images) | [animer-formation.md](animer-formation.md) | 2026-12-09 |
+| Évaluation et suivi des formations.docx | [evaluer-formation](../cours/evaluer-formation.html) | Intégré | Complète (texte et images) | [evaluer-formation.md](evaluer-formation.md) | 2026-12-09 |
+| Relation client et satisfaction.docx | [relation-client](../cours/relation-client.html) | Intégré | Complète (texte et images) | [relation-client.md](relation-client.md) | 2026-12-09 |
 | Micronutriments - fiches visuelles (ancienne version).html | (remplacée par la page Micronutriments) | Archivé | Ancienne page, conservée pour mémoire | – | 2026-10-15 |
 
 ## Écarts entre les cours
@@ -64,9 +78,16 @@ Les cours ne donnent pas toujours les mêmes chiffres. Chaque page garde **les c
 | Crevette cuite | 74,9 g d’eau, 20,5 g de protéines, 0,2 g de glucides, 91,3 kcal · 74 g, 19,7 g, 3,2 g, 99 kcal | Viandes, œufs et poissons · Mémo des valeurs |
 | Riz blanc cuit | 130 kcal · 145 kcal (et 110 à 130 kcal selon la variété) pour 100 g | Féculents · Mémo des valeurs |
 | Farine blanche | Eau 15 g, 1 400 kJ, 330 kcal · eau 11 g, 1 510 kJ, 356 kcal (T45) | Mémo des valeurs (deux tableaux du même document) |
-| Température de réfrigération | +1 à +5 °C · 0 à 4 °C (denrées périssables) · 0 à +4 °C (zone réfrigérée) · réfrigérateur à +4 °C, étagères 0 à 4, 4 à 6 et 6 à 10 °C · préparations maison ≤ 3 °C, steak haché et poisson frais ≤ 2 °C | Conservation · TIAC · Contraintes d’une structure · Conservation (schéma du réfrigérateur) · HACCP |
+| Température de réfrigération | +1 à +5 °C · 0 à 4 °C (denrées périssables) · 0 à +4 °C (zone réfrigérée) · réfrigérateur à +4 °C, étagères 0 à 4, 4 à 6 et 6 à 10 °C · préparations maison ≤ 3 °C, steak haché et poisson frais ≤ 2 °C · à la livraison : réfrigérés 0 à +4 °C, viandes hachées +2 °C maximum, poissons 0 à +2 °C | Conservation · TIAC · Contraintes d’une structure · Conservation (schéma du réfrigérateur) · HACCP · Choisir ses fournisseurs |
 | EGAlim 50 % de produits durables dont 20 % bio | Restauration collective publique · publique depuis 2022, privée depuis 2024 | Menus en collectivité · Panorama de la restauration collective |
 | Plan hebdomadaire de l’étude de cas | 2 viandes blanches, 1 poisson, 1 légumineuses ou œufs, 1 viande rouge · menu proposé : 1 viande blanche, 2 légumineuses ou œufs | Menus en collectivité (même document) |
+| Réserves de glycogène | 300 à 500 g (foie et muscles) · 200 à 250 g dans les muscles et environ 100 g dans le foie | Macronutriments · Alimentation du sportif |
+| Part d'eau dans le corps (sportif) | 60 à 70 % · 50 à 60 % · ≈ 60 % | Alimentation du sportif · Boissons · Déterminants |
+| Protéines du sportif | 1,2 à 2 g/kg/j · 1 à 1,2 (endurance), 1,4 à 1,6 (force), 1,8 à 2 (prise de masse) | Macronutriments · Alimentation du sportif |
+| Protéines de l'adulte | 0,8 à 1,2 g/kg/j · 0,8 g/kg/j (sédentaire) | Macronutriments, Déterminants · Régimes spécifiques |
+| Calcium de l'adulte | ≈ 900 mg · environ 1 g par jour | Micronutriments · Alimentation du sportif |
+| Végétaux aux protéines complètes | quinoa seul · soja et quinoa · soja, quinoa et amarante | Alimentation du sportif · Régimes spécifiques · Macronutriments |
+| Avoine et gluten | à exclure · contient « parfois » du gluten | Alimentation du sportif · Régimes spécifiques |
 
 ## Légende des statuts
 
@@ -95,7 +116,8 @@ Page `fiches-bristol.html` : une fiche A5 par onglet de cours, notes au recto, c
 
 | Cours | Fiches | Statut | Date |
 |---|---|---|---|
-| Les 26 cours | 162 (une par onglet, `fiches/<slug>.js`) | Écrites et vérifiées : chaque onglet du cours a sa fiche, tout tient sur la face A5 | 2026-11-18 |
+| Les 26 premiers cours | 162 (une par onglet, `fiches/<slug>.js`) | Écrites et vérifiées : chaque onglet du cours a sa fiche, tout tient sur la face A5 | 2026-11-18 |
+| 14 cours ajoutés | 85 (une par onglet) | Écrites et vérifiées | 2026-12-09 |
 
 Les fiches reprennent l’essentiel de chaque onglet : ce ne sont pas des copies intégrales du cours. Les écarts déjà notés (entre cours ou dans un document) sont repris tels que la page les affiche, par exemple les lipides à 35 à 40 % de l’AET dans Déterminants, Plans et menus, Références collectives, contre 30 à 35 % dans Macronutriments.
 
@@ -105,6 +127,7 @@ Les fiches reprennent l’essentiel de chaque onglet : ce ne sont pas des copies
 
 | Cours | Statut | Date |
 |---|---|---|
-| Les 26 cours | Rédigés, un mémo par cours, tous les onglets ; de 1,5 à 7,5 pages A4 selon le cours | 2026-11-20 |
+| Les 26 premiers cours | Rédigés, un mémo par cours, tous les onglets ; de 1,5 à 7,5 pages A4 selon le cours | 2026-11-20 |
+| 14 cours ajoutés | Rédigés, un mémo par cours, tous les onglets | 2026-12-09 |
 
 Les mémos reprennent les chiffres de chaque page, y compris les écarts déjà notés ci-dessus (ex. répartition des repas entre Composition des repas et Plans et menus, lipides de l’AET) et les coquilles signalées dans les suivis (ex. « E20 », sans doute E202, dans Conservation).

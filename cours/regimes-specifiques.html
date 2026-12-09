@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Les régimes spécifiques · Révisions nutrition</title>
+<meta name="description" content="Fiches visuelles du cours Les régimes spécifiques.">
+<link rel="icon" href="../assets/icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/icone-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/fiches.css?v=20261209b">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="back" href="../index.html">← Tous les cours</a>
+    <div class="top-in">
+      <div>
+        <span class="eyebrow">Fiches visuelles · Accompagner une personne</span>
+        <h1 style="--hl:var(--fl-s)">Les régimes <em>spécifiques</em></h1>
+        <p class="sub">Végétarien, végétalien, sans gluten, sans lactose : ce qui est exclu, comment remplacer, ce qu’il faut surveiller.</p>
+      </div>
+      <div class="legend"><span class="fl">Végétal</span><span class="pro">Protéines</span><span class="glu">Gluten</span><span class="lai">Lactose</span><span class="bad-f">Vigilance</span></div>
+    </div>
+  </div>
+</header>
+
+<nav class="fnav" aria-label="Fiches du cours">
+  <div class="wrap">
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <label class="quiz-toggle"><input type="checkbox" class="switch" id="quiz"><span>Cacher <span class="long">les chiffres</span></span></label>
+  </div>
+  <div class="quiz-banner" id="quiz-banner" hidden>Mode révision : touchez une case grise ou un graphique flou pour le révéler.</div>
+</nav>
+
+<main class="fiche wrap" id="main">
+
+<section id="panorama" data-name="Panorama">
+  <p class="lead">Deux grandes raisons de suivre un régime : des <b>convictions</b>, ou un meilleur <b>confort digestif</b>.</p>
+  <div class="g2">
+    <div class="card tint fl"><span class="tag">Sans viande</span><h3>Végétarisme, végétalisme, véganisme</h3><p>Ils reposent sur une idéologie plutôt que sur une indication médicale. Comme l’agriculture biologique, ils sont nés en réaction à l’élevage et à l’agriculture intensifs.</p></div>
+    <div class="card tint glu"><span class="tag">Sensibilité</span><h3>Sans gluten, sans lactose</h3><p>Ils améliorent le confort digestif des personnes sensibles à certains aliments. Le sans gluten est aussi le traitement de la maladie cœliaque.</p></div>
+  </div>
+
+  <h2 class="sec">Qui mange quoi ? <small>Choisissez un régime</small></h2>
+  <div class="card fl"><div id="qui-seg"></div><div id="qui" aria-live="polite"></div></div>
+
+  <h2 class="sec">Retrouver le régime <small>Exercice</small></h2>
+  <div id="qui-quiz"></div>
+
+  <h2 class="sec">Un régime végétarien bien mené</h2>
+  <div class="g2">
+    <div class="card good"><h3>Sans risque s’il est équilibré</h3><p>Il suit davantage les recommandations que l’alimentation habituelle des pays industrialisés, trop riche en graisses saturées, protéines, sel et sucres. La viande n’est pas indispensable : en Inde, près d’un tiers de la population est végétarienne.</p></div>
+    <div class="card bad"><h3>À surveiller</h3><p>Les <b>protéines</b> d’abord. Sans poisson, les <b>oméga-3</b>.</p></div>
+  </div>
+</section>
+
+<section id="proteines" data-name="Protéines" hidden>
+  <p class="lead">On ne supprime pas la viande sans la <b>remplacer</b> : sans protéines de substitution, la carence arrive à long terme.</p>
+  <p>Les protéines servent à la peau, aux muscles, aux anticorps, au transport de l’oxygène et aux enzymes digestives.</p>
+
+  <h2 class="sec">Combien par jour ? <small>Réglez le poids</small></h2>
+  <div class="card pro"><div class="form"><div class="inp"><label for="kg">Poids</label><span class="val" id="kg-o" data-nohide></span><input type="range" id="kg" min="45" max="110" step="1" value="75"></div></div><div class="result pro" id="prot" aria-live="polite"></div><div id="equiv"></div></div>
+  <p>Repère pour un adulte sédentaire. Il augmente chez les sportifs, les femmes enceintes ou allaitantes, les personnes âgées, ou avec certains traitements. L’équilibre se fait sur plusieurs jours. Trop de protéines abîme les reins.</p>
+
+  <h2 class="sec">La complémentarité <small>Associez deux familles</small></h2>
+  <div class="card pro"><div id="cpA"></div><p style="text-align:center;margin:4px 0"><b>avec</b></p><div id="cpB"></div><div class="result" id="cp" aria-live="polite"></div></div>
+  <div class="g2">
+    <div class="card tint pro"><h3>Légumineuses</h3><p>Pois chiches, pois cassés, petits pois, haricots secs, lentilles, fèves, azukis, flageolets, soja. Elles manquent de <b>méthionine</b>.</p></div>
+    <div class="card tint glu"><h3>Céréales, noix, graines</h3><p>Riz, maïs, quinoa, blé, seigle, sorgho, noix, amandes, cajou, graines de courge, lupin, tournesol, sésame, graines germées. Les céréales manquent de <b>lysine</b>.</p></div>
+  </div>
+  <p class="note"><span>L’association se fait au moins <b>dans la même journée</b>, pas forcément au même repas. Les jours avec œufs ou laitages, la question ne se pose pas.</span></p>
+
+  <h2 class="sec">Bien assimilées ou non ? <small>Du moins bon au meilleur</small></h2>
+  <div class="tbl pro"><table><thead><tr><th>Assimilation</th><th>Aliments</th></tr></thead><tbody>
+    <tr><th>Mauvaise</th><td>Fruits, légumes</td></tr>
+    <tr><th>Correcte</th><td>Haricots secs, lentilles</td></tr>
+    <tr><th>Bonne</th><td>Pois, pois chiches, fèves, blé</td></tr>
+    <tr><th>Excellente</th><td>Soja, quinoa : tous les acides aminés essentiels</td></tr>
+  </tbody></table></div>
+  <div class="g2">
+    <div class="card good"><h3>Mieux les digérer</h3><ul><li>Fruits et légumes cuits</li><li>Céréales et légumineuses trempées, voire germées</li><li>Aliments lactofermentés, riches en probiotiques</li><li>Soja et quinoa régulièrement</li><li>Des fibres avec les protéines</li></ul></div>
+    <div class="card bad"><h3>Fausses viandes : lire l’étiquette</h3><p>Saucisses de tofu, soja texturé, nuggets de blé : souvent riches en protéines et pratiques pour varier. Mais ce sont surtout des produits transformés, riches en gras, sel, additifs, parfois en sucre. Pas nécessaires si on varie.</p></div>
+  </div>
+  <p>Remplacer la viande par du fromage à chaque repas n’est pas une solution (sel et gras), ni par des œufs systématiquement.</p>
+</section>
+
+<section id="quotidien" data-name="Au quotidien" hidden>
+  <p class="lead">Être végétarien, ce n’est pas <b>retirer</b>, c’est <b>composer autrement</b>.</p>
+
+  <h2 class="sec">Six astuces <small>Une par une</small></h2>
+  <div id="astuces"></div>
+
+  <h2 class="sec">À chaque repas</h2>
+  <div class="grid">
+    <div class="card tint pro"><h3>Des protéines végétales</h3><p>En variant les sources.</p></div>
+    <div class="card tint fl"><h3>Des légumes et des fruits</h3><p>Vitamines, minéraux et fibres, qui aident à digérer les protéines.</p></div>
+    <div class="card tint lip"><h3>Un peu d’huile végétale</h3><p>Des lipides, dont les oméga-3 selon l’huile.</p></div>
+  </div>
+
+  <h2 class="sec">Le rôle des autres nutriments</h2>
+  <div id="roles"></div>
+
+  <h2 class="sec">Dans les placards</h2>
+  <div class="g2">
+    <div class="card tint ink"><h3>Au supermarché</h3><ul><li>Soja : tofu, edamame, yaourts</li><li>Haricots rouges ou blancs, lentilles</li><li>Pois cassés, pois chiches, fèves, petits pois</li><li>Riz complet, quinoa, blé, boulgour</li><li>Amandes, noix, cacahuètes, pignons, graines de lin, tournesol, sésame</li></ul></div>
+    <div class="card tint fl"><h3>En boutique spécialisée</h3><ul><li>Purées d’oléagineux</li><li>Seitan, pour la « fausse viande »</li><li>Algues</li><li>Millet, orge</li><li>Pâtes de lentilles ou de pois chiches</li></ul></div>
+  </div>
+
+  <h2 class="sec">Trois jours de menus végétariens <small>Choisissez le jour</small></h2>
+  <div class="card fl"><div id="jour-seg"></div><div id="jour" aria-live="polite"></div></div>
+
+  <h2 class="sec">Les noms des produits végétaux</h2>
+  <p>Le cours cite le <b>décret n° 2022-947 du 29 juin 2022</b>, prévu pour le <span class='num hideable'>1er octobre 2022</span> : il interdit les mots de la boucherie, de la charcuterie et de la poissonnerie (« steak », « lardons », « saucisses », « nuggets »…) pour un produit transformé à base de protéines végétales. Les produits à base d’œufs sont aussi cités. Il ne vise ni les produits légalement fabriqués ou vendus dans un autre État de l’Union européenne ou en Turquie, ni la viande de laboratoire.</p>
+  <p class="note"><span>Ce texte date de l’écriture du cours. Vérifiez la règle en vigueur avant de l’utiliser.</span></p>
+</section>
+
+<section id="vegetalisme" data-name="Végétalisme" hidden>
+  <p class="lead">Uniquement des végétaux : beaucoup de fibres et d’antioxydants, mais un <b>fort risque de carence</b> sans accompagnement.</p>
+  <div class="g2">
+    <div class="card good"><h3>Avantages</h3><ul><li>IMC, mauvais cholestérol et glycémie plus favorables que chez les omnivores</li><li>Beaucoup de fibres, vitamines, minéraux et antioxydants</li></ul></div>
+    <div class="card bad"><h3>Inconvénients</h3><ul><li>Carence en vitamine B12 inévitable sans supplément</li><li>Plus de risque de thrombose selon les études (B12 et oméga-3 trop bas)</li><li>Accompagnement par un nutritionniste ou un diététicien, bilan médical annuel</li></ul></div>
+  </div>
+
+  <h2 class="sec">Les nutriments à surveiller <small>Touchez un nutriment</small></h2>
+  <div id="nutri"></div>
+
+  <h2 class="sec">Les publics à qui il n’est pas recommandé <small>En France, selon le cours</small></h2>
+  <div class="g3">
+    <div class="card bad"><h3>Grossesse, allaitement</h3><p>Besoins très augmentés en fer, B9, B12, vitamine D, calcium et oméga-3 : supplémentation indispensable.</p></div>
+    <div class="card bad"><h3>Nourrissons</h3><p>Lait maternel ou préparations pour nourrissons seulement, jusqu’à la diversification. Ensuite, environ 500 mL par jour jusqu’à 2 ans. Les boissons végétales ne les remplacent <b>jamais</b> : danger pour le développement, voire danger de mort.</p></div>
+    <div class="card bad"><h3>Enfants, adolescents</h3><p>Os, cerveau puis muscles se construisent : calcium, fer, B12, vitamine D et protéines en quantité.</p></div>
+  </div>
+  <p>S’y ajoutent les personnes âgées et les personnes malades.</p>
+
+  <h2 class="sec">Construire la journée</h2>
+  <div class="pipe p4 fl">
+    <div class="stn"><span class="num-step" data-nohide>1</span><h4>Associer</h4><p>Céréales et légumineuses variées sur la journée.</p></div>
+    <div class="stn"><span class="num-step" data-nohide>2</span><h4>Colorer</h4><p>Fruits et légumes à chaque repas, dont des crus.</p></div>
+    <div class="stn"><span class="num-step" data-nohide>3</span><h4>Varier</h4><p>Graines, huiles, céréales, produits frais et de saison.</p></div>
+    <div class="stn"><span class="num-step" data-nohide>4</span><h4>Cuire doucement</h4><p>Vapeur douce ou cuisson très rapide, pour garder les nutriments.</p></div>
+  </div>
+</section>
+
+<section id="transition" data-name="Transition" hidden>
+  <p class="lead">D’un coup ou <b>petit à petit</b>, dans l’ordre ou le désordre : six étapes possibles.</p>
+  <div id="trans"></div>
+
+  <h2 class="sec">Remplacer l’œuf <small>Choisissez la recette et le nombre d’œufs</small></h2>
+  <div class="card lai"><div id="oeuf-seg"></div><div class="form"><div class="inp"><label for="nb">Nombre d’œufs à remplacer</label><span class="val" id="nb-o" data-nohide></span><input type="range" id="nb" min="1" max="6" step="1" value="1"></div></div><div class="result lai" id="oeuf" aria-live="polite" data-nohide></div></div>
+
+  <h2 class="sec">Remplacer les autres produits</h2>
+  <div class="tbl fl"><table><thead><tr><th>Produit</th><th>Par quoi</th></tr></thead><tbody>
+    <tr><th>Lait</th><td>Boissons végétales. Soja pour les crèmes, avoine pour les pâtisseries, riz pour le salé</td></tr>
+    <tr><th>Crème fraîche</th><td>Crème de soja ou de coco</td></tr>
+    <tr><th>Yaourts, crèmes desserts</th><td>Versions végétales : avoine, soja, riz, coco</td></tr>
+    <tr><th>Beurre</th><td>Huile d’olive, de coco, de tournesol</td></tr>
+    <tr><th>Fromage</th><td>Fromages végétaux ; levure maltée à la place du parmesan</td></tr>
+    <tr><th>Miel</th><td>Confiture, compote, purée d’oléagineux, sirop d’érable, d’agave ou de riz, cramaillotte</td></tr>
+  </tbody></table></div>
+
+  <h2 class="sec">Les additifs d’origine animale</h2>
+  <div class="tbl ink"><table><thead><tr><th>Additif</th><th>Origine</th><th>Fonction</th></tr></thead><tbody>
+    <tr><th>E120, carmin</th><td>Cochenilles</td><td>Colorant rouge</td></tr>
+    <tr><th>E161g</th><td>Végétale ou poissons</td><td>Colorant orange</td></tr>
+    <tr><th>E441, gélatine</th><td>Porc, bœuf ou poissons</td><td>Épaississant</td></tr>
+    <tr><th>E542, phosphate d’os</th><td>Os animaux</td><td>Acidifiant</td></tr>
+    <tr><th>E901, cire d’abeille</th><td>Abeilles</td><td>Divers</td></tr>
+    <tr><th>E904, résine de shellac</th><td>Puceron</td><td>Non précisée</td></tr>
+    <tr><th>E913, lanoline</th><td>Laine de mouton</td><td>Divers</td></tr>
+    <tr><th>E1100, amylase</th><td>Porc ou moisissures</td><td>Divers</td></tr>
+    <tr><th>E1105, lysozyme</th><td>Blanc d’œuf</td><td>Conservateur</td></tr>
+  </tbody></table></div>
+  <p>L’origine n’est pas toujours écrite. En régime végan strict : contacter le fabricant, choisir des produits certifiés « Végan », ou cuisiner maison.</p>
+</section>
+
+<section id="gluten" data-name="Sans gluten" hidden>
+  <p class="lead">Le gluten est une <b>substance protéique</b> du blé, de l’orge, du seigle, de l’épeautre, du kamut et parfois de l’avoine.</p>
+
+  <h2 class="sec">Trois troubles à ne pas confondre</h2>
+  <div class="tbl glu"><table><thead><tr><th>Repère</th><th>Maladie cœliaque</th><th>Allergie au blé</th><th>Sensibilité (SNCG)</th></tr></thead><tbody>
+    <tr><th>Nature</th><td>Auto-immune, chronique</td><td>Allergie, rare, surtout chez le nourrisson</td><td>Mécanisme inconnu</td></tr>
+    <tr><th>Responsable</th><td>La gliadine du gluten</td><td>Des composants du blé, dont parfois le gluten</td><td>Gluten ou autre composant du blé</td></tr>
+    <tr><th>Intestin abîmé</th><td>Oui</td><td>Non</td><td>Non</td></tr>
+    <tr><th>Anticorps spécifiques</th><td>Oui</td><td>Oui</td><td>Non</td></tr>
+    <tr><th>Délai</th><td>Non précisé</td><td>Quelques minutes à quelques heures</td><td>Quelques heures à quelques jours</td></tr>
+    <tr><th>Éviction</th><td>Totale, à vie</td><td>Blé, et gluten en général</td><td>Améliore ; éviction totale débattue</td></tr>
+    <tr><th>Gravité</th><td>Cancers digestifs, ostéoporose, stérilité, dénutrition sans régime</td><td>Jusqu’au choc anaphylactique</td><td>Pas de complication évolutive</td></tr>
+  </tbody></table></div>
+
+  <h2 class="sec">Quel trouble ? <small>Exercice</small></h2>
+  <div id="glu-quiz"></div>
+
+  <h2 class="sec">La maladie cœliaque en détail</h2>
+  <div class="grid">
+    <div class="card bad"><h3>Signes</h3><ul><li>Diarrhée chronique, douleurs, ballonnements, flatulences, perte de poids</li><li>Fatigue prolongée, anémies, ostéoporose</li></ul></div>
+    <div class="card tint ink"><h3>Diagnostic</h3><p>Prise de sang pour chercher les anticorps, bilan des anémies, ostéodensitométrie.</p></div>
+    <div class="card good"><h3>Traitement</h3><p>Le régime sans gluten. Les anticorps disparaissent en quelques mois, l’intestin se régénère. Un diététicien aide à manger varié.</p></div>
+  </div>
+
+  <h2 class="sec">Je peux ou je ne peux pas ? <small>Exercice, régime sans gluten</small></h2>
+  <div id="glu-alim"></div>
+  <div class="g2">
+    <div class="card bad"><h3>À écarter</h3><ul><li>Pain, viennoiseries, pâtisseries, pâtes, semoule, pizza, biscuits</li><li>La plupart des céréales du petit-déjeuner et pour nourrissons</li><li>Aliments panés, enfarinés, en pâte à frire, pains de viande ou de poisson</li><li>Soupes, sauces et desserts liés à la farine, sauce soja</li><li>Toutes les bières, le seitan</li></ul></div>
+    <div class="card good"><h3>Pour remplacer</h3><p>Riz, maïs, sarrasin, pomme de terre, farine de châtaigne.</p></div>
+  </div>
+  <p class="note"><span>Le gluten se cache aussi dans la charcuterie, le sucre glace, les épices et des médicaments. C’est un allergène : l’étiquette le signale en gras.</span></p>
+  <div class="g2">
+    <div class="card tint ink"><h3>Autres troubles</h3><p>Certaines <b>dermatites</b> disparaissent sans gluten. Pour l’épilepsie, l’ataxie, l’autisme ou la maladie de Parkinson, les études ne concluent pas.</p></div>
+    <div class="card tint ink"><h3>Un effet de mode</h3><p>Né aux États-Unis il y a une vingtaine d’années : le gluten irriterait l’intestin de tous. Ce n’est pas démontré.</p></div>
+  </div>
+</section>
+
+<section id="lactose" data-name="Sans lactose" hidden>
+  <p class="lead">Le lactose est le <b>sucre du lait</b>. Sans assez de <b>lactase</b> pour le couper en deux, il se digère mal.</p>
+  <div class="g2">
+    <div class="card tint lai"><span class="tag">Intolérance</span><h3>Au lactose</h3><ul><li>Déficit en lactase, plus ou moins fort</li><li>Troubles digestifs, sans complication grave</li><li>Régime le plus souvent <b>partiel</b> ; un écart n’est pas important</li></ul></div>
+    <div class="card bad"><span class="tag">Allergie</span><h3>Aux protéines de lait de vache (APLV)</h3><ul><li>Fréquente chez le nourrisson, rare chez l’adulte</li><li>Inflammation de la peau et des intestins</li><li>Éviction <b>totale</b>, après confirmation du diagnostic</li></ul></div>
+  </div>
+
+  <h2 class="sec">Intolérance ou allergie ? <small>Exercice</small></h2>
+  <div id="lac-quiz"></div>
+
+  <h2 class="sec">Combien de lactose ? <small>« Plus le produit est transformé, moins il contient de lactose »</small></h2>
+  <div id="lac-alim"></div>
+  <div class="tbl lai"><table><thead><tr><th>Produit</th><th>Lactose</th><th>Pourquoi</th></tr></thead><tbody>
+    <tr><th>Lait</th><td>Le plus riche</td><td>Liquide, il quitte vite l’estomac : le lactose arrive en masse</td></tr>
+    <tr><th>Yaourt</th><td>Souvent mieux supporté</td><td>Il arrive plus lentement, la lactase a le temps d’agir</td></tr>
+    <tr><th>Mozzarella, feta, ricotta, fromages frais</th><td>Teneur modérée</td><td>Frais et fondus : poudre de lait souvent ajoutée, à repérer sur l’étiquette</td></tr>
+    <tr><th>Brie, tomme, camembert, raclette</th><td>Traces</td><td>Une partie part avec le petit-lait, les bactéries dégradent le reste</td></tr>
+    <tr><th>Comté, parmesan</th><td>Traces</td><td>Presque plus rien après 6 semaines de maturation</td></tr>
+    <tr><th>Beurre</th><td>Presque pas</td><td></td></tr>
+  </tbody></table></div>
+
+  <h2 class="sec">Mieux tolérer</h2>
+  <div class="grid">
+    <div class="card good"><h3>Associer</h3><p>Des protéines et des matières grasses avec le produit laitier.</p></div>
+    <div class="card good"><h3>Fractionner</h3><p>De petites portions réparties.</p></div>
+    <div class="card tint ink"><h3>Lactase en gélules</h3><p>Sans ordonnance. Une aide ponctuelle en cas d’écart, qui ne remplace pas le régime.</p></div>
+  </div>
+  <p class="note"><span><b>Calcium</b> : œufs, moules, huîtres, noix, persil, haricots verts, poireau, eaux minérales, suppléments si utile. But : prévenir l’ostéoporose.</span></p>
+
+  <h2 class="sec">APLV : ce qu’il faut repérer</h2>
+  <div class="g2">
+    <div class="card bad"><h3>Aliments concernés</h3><p>Lait (y compris laits infantiles standard), laitages, beurre, crème. Et souvent : margarines, petits pots, biscottes, pain de mie, pain brioché, biscuits, purées instantanées, mayonnaise, béchamel. Choisir la mention « sans lait ».</p></div>
+    <div class="card bad"><h3>Mots sur l’étiquette</h3><p>Protéines lactées ou de lait, petit-lait, coagulum, lactoprotéine, lactoglobuline, protéine du lactosérum, lactis proteinum, caséine, caséinate, lactalbumine, sérum albumine, lactose, protéines animales d’origine non précisée.</p></div>
+  </div>
+  <p>Certains médicaments contiennent aussi du lait.</p>
+</section>
+
+<section id="recettes" data-name="Recettes" hidden>
+  <p class="lead">Six recettes du cours : trois <b>végétariennes</b>, trois <b>véganes</b>.</p>
+  <div data-nohide><div id="rec"></div></div>
+</section>
+</main>
+
+<script src="../assets/js/fiches.js?v=20261209b"></script>
+<script src="regimes-specifiques.js?v=20261209b"></script>
+<script src="../memos/regimes-specifiques.js?v=20261209b"></script>
+</body>
+</html>

@@ -220,6 +220,56 @@
     }).join("");
   }
 
+  // Explorateur tout prêt dans un seul bloc : groupes = [[cls, étiquette, [[nom, [titre, texte], ...], ...]], ...]
+  function puces(el, groupes, vide) {
+    el.style.cssText = "display:grid;gap:12px;min-width:0";
+    el.innerHTML = `<div></div><div class="panel empty" aria-live="polite">${vide || "Choisissez un élément."}</div>`;
+    explorer(el.firstElementChild, el.lastElementChild, groupes.map(([cls, label, items]) => ({ cls, label, items: items.map(([name, ...rows]) => ({ name, rows })) })));
+  }
+
+  // Parcours en étapes : barre numérotée, détail, précédent / suivant. liste = [[titre, html], ...]
+  function etapes(el, liste, cls = "ink", nom = "Étape") {
+    let cur = 0;
+    el.classList.add("card", cls);
+    el.style.gap = "12px";
+    const draw = () => {
+      el.innerHTML = `<div class="stack3" data-nohide>${liste.map((x, i) => `<button type="button" class="etp" data-i="${i}" aria-label="${nom} ${i + 1}" aria-pressed="${i === cur}">${i + 1}</button>`).join("")}</div>
+        <div class="result ${cls}" aria-live="polite"><span class="tag" data-nohide>${nom} ${cur + 1} sur ${liste.length}</span><h3>${liste[cur][0]}</h3><div>${liste[cur][1]}</div></div>
+        <div style="display:flex;gap:8px;justify-content:space-between"><button type="button" class="chip" data-d="-1" ${cur ? "" : "disabled"}>← Précédente</button><button type="button" class="chip" data-d="1" ${cur < liste.length - 1 ? "" : "disabled"}>Suivante →</button></div>`;
+    };
+    el.addEventListener("click", e => {
+      const b = e.target.closest("[data-i],[data-d]"); if (!b || b.disabled) return;
+      const sel = b.dataset.i != null ? `[data-i="${b.dataset.i}"]` : `[data-d="${b.dataset.d}"]`;
+      cur = b.dataset.i != null ? +b.dataset.i : cur + +b.dataset.d;
+      draw();
+      const f = el.querySelector(sel); if (f) f.focus({ preventScroll: true });
+    });
+    draw();
+  }
+
+  // Exercice : relier chaque situation à la bonne réponse. items = [[situation, indice de la réponse, explication], ...]
+  function classer(el, choix, items) {
+    const rep = {};
+    el.classList.add("card");
+    const draw = () => {
+      const n = Object.keys(rep).length, ok = items.filter((x, i) => rep[i] === x[1]).length;
+      el.innerHTML = `<span class="tag" data-nohide aria-live="polite">${n ? `${ok} juste${ok > 1 ? "s" : ""} sur ${items.length}` : "À vous : choisissez une réponse par ligne"}</span>` + items.map(([t, bon, pq], i) => {
+        const a = rep[i], juste = a === bon;
+        return `<div class="clr"><div class="q"><b>${t}</b>${a != null ? `<small class="${juste ? "ok" : "ko"}">${juste ? "Juste" : "Non : " + choix[bon]}${pq ? ". " + pq : ""}</small>` : ""}</div>${choix.length <= 3
+          ? `<div class="seg" role="group">${choix.map((c, j) => `<button type="button" data-q="${i}" data-a="${j}" aria-pressed="${a === j}">${c}</button>`).join("")}</div>`
+          : `<div class="inp"><select data-q="${i}" aria-label="Réponse"><option value="">Choisir…</option>${choix.map((c, j) => `<option value="${j}" ${a === j ? "selected" : ""}>${c}</option>`).join("")}</select></div>`}</div>`;
+      }).join("");
+    };
+    const set = (q, a) => {
+      if (a === "") delete rep[q]; else rep[q] = +a;
+      draw();
+      const f = el.querySelector(`select[data-q="${q}"], button[data-q="${q}"][data-a="${a}"]`); if (f) f.focus({ preventScroll: true });
+    };
+    el.addEventListener("click", e => { const b = e.target.closest("button[data-a]"); if (b) set(b.dataset.q, b.dataset.a); });
+    el.addEventListener("change", e => { const s = e.target.closest("select[data-q]"); if (s) set(s.dataset.q, s.value); });
+    draw();
+  }
+
   // Cartes « question / réponse » : un bouton [data-reveal] montre la réponse
   document.addEventListener("click", e => {
     const b = e.target.closest("[data-reveal]"); if (!b) return;
@@ -266,6 +316,6 @@
     if (!memoKeys) { memoKeys = true; document.addEventListener("keydown", e => { if (e.key === "Escape" && document.body.classList.contains("memo-open")) window.Fiches.memoOpen(false); }); }
   }
 
-  window.Fiches = { $, $$, NAMES, fmt, pic, initPics, wrapNumbers, seg, explorer, hbars, memo };
+  window.Fiches = { $, $$, NAMES, fmt, pic, initPics, wrapNumbers, seg, explorer, hbars, puces, etapes, classer, memo };
   document.addEventListener("DOMContentLoaded", () => { initPics(); initTabs(); initQuiz(); });
 })();

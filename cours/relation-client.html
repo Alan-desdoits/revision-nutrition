@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Relation client et satisfaction · Révisions nutrition</title>
+<meta name="description" content="Fiches visuelles du cours Relation client et satisfaction.">
+<link rel="icon" href="../assets/icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/icone-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/fiches.css?v=20261209b">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="back" href="../index.html">← Tous les cours</a>
+    <div class="top-in">
+      <div>
+        <span class="eyebrow">Fiches visuelles · Formation et relation client</span>
+        <h1 style="--hl:var(--glu-m)">La relation <em>client</em></h1>
+        <p class="sub">Écouter, suivre, mesurer, réparer, fidéliser : et connaître le contrat et les responsabilités du professionnel de la nutrition.</p>
+      </div>
+      <div class="legend"><span class="glu">Relation</span><span class="good-f">Satisfaction</span><span class="bad-f">Réclamations</span><span class="ink">Cadre juridique</span></div>
+    </div>
+  </div>
+</header>
+
+<nav class="fnav" aria-label="Fiches du cours">
+  <div class="wrap">
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <label class="quiz-toggle"><input type="checkbox" class="switch" id="quiz"><span>Cacher <span class="long">les chiffres</span></span></label>
+  </div>
+  <div class="quiz-banner" id="quiz-banner" hidden>Mode révision : touchez une case grise ou un graphique flou pour le révéler.</div>
+</nav>
+
+<main class="fiche wrap" id="main">
+
+<section id="role" data-name="Le rôle du client">
+  <p class="lead">Le client est au <b>cœur de la réussite</b>. Sa satisfaction détermine sa fidélité, la réputation et la pérennité de l’activité.</p>
+  <p>La relation commence au premier contact, continue pendant la prestation et se prolonge après. Le client peut être un particulier, une collectivité, une direction d’établissement ou un gestionnaire de structure.</p>
+  <div class="grid">
+    <div class="card tint glu"><h3>Fidéliser</h3><p>Satisfait, il revient ; engagé, il devient <b>ambassadeur</b>. Suivi plusieurs mois, il change moins de prestataire.</p></div>
+    <div class="card tint glu"><h3>Faire croître</h3><p>Un client fidèle diversifie ses achats. Après un atelier sur l’équilibre, il s’inscrit à la cuisine végétarienne et invite un ami.</p></div>
+    <div class="card tint glu"><h3>Construire l’image</h3><p>Bouche-à-oreille et avis en ligne ont un fort pouvoir d’influence.</p></div>
+    <div class="card tint glu"><h3>Se démarquer</h3><p>À offres semblables, l’écoute, l’adaptation et la réactivité font la différence, même sans les tarifs les plus bas.</p></div>
+  </div>
+
+  <h2 class="sec">Cinq fondamentaux</h2>
+  <div id="fond"></div>
+
+  <h2 class="sec">Reformulez</h2>
+  <div class="g2">
+    <div class="card reveal-card"><h3>« 30 g de protéines par repas » : comment le dire simplement ?</h3><button type="button" class="chip ink" data-reveal>Voir la réponse</button><div class="answer" hidden><p>« Une portion équivalente à la taille de la paume de votre main. »</p></div></div>
+    <div class="card reveal-card"><h3>Un client dit : « Je veux perdre du poids. » Que faites-vous ?</h3><button type="button" class="chip ink" data-reveal>Voir la réponse</button><div class="answer" hidden><p>Poser des questions ouvertes et reformuler. Son vrai objectif peut être d’avoir plus d’énergie au travail : le programme ne sera pas le même.</p></div></div>
+  </div>
+</section>
+
+<section id="outils" data-name="Les outils" hidden>
+  <p class="lead">Les qualités humaines ne suffisent pas : il faut <b>organiser</b> les informations et <b>assurer</b> un suivi.</p>
+  <div id="out"></div>
+
+  <h2 class="sec">Quel outil ? <small>Exercice</small></h2>
+  <div id="out-quiz"></div>
+</section>
+
+<section id="satisfaction" data-name="La satisfaction" hidden>
+  <p class="lead">Satisfaction = ce que le client <b>perçoit</b>, comparé à ce qu’il <b>attend</b>.</p>
+
+  <h2 class="sec">Attentes et prestation <small>Le client attend un plan alimentaire clair avec quelques recettes simples</small></h2>
+  <div id="att-seg"></div>
+  <div class="result" id="att" aria-live="polite"></div>
+
+  <h2 class="sec">Le Net Promoter Score (NPS) <small>Touchez une note</small></h2>
+  <div class="card glu"><h3>« Recommanderiez-vous notre service à un proche ? »</h3><div id="nps" data-nohide style="display:flex;flex-wrap:wrap;gap:6px"></div><div class="result" id="nps-out" aria-live="polite"></div></div>
+  <div class="tbl good-f"><table><thead><tr><th>Note</th><th>Profil</th><th>Sens</th></tr></thead><tbody>
+    <tr><th>9 à 10</th><td>Promoteurs</td><td>Très satisfaits, susceptibles de recommander</td></tr>
+    <tr><th>7 à 8</th><td>Passifs</td><td>Satisfaits mais peu engagés</td></tr>
+    <tr><th>0 à 6</th><td>Détracteurs</td><td>Insatisfaits, risque de bouche-à-oreille négatif</td></tr>
+  </tbody></table></div>
+
+  <h2 class="sec">Autres mesures</h2>
+  <div class="g2">
+    <div class="card tint ink"><h3>Enquêtes et avis</h3><ul><li>Enquête courte juste après : « Qu’avez-vous le plus apprécié ? », « Qu’aimeriez-vous voir amélioré ? »</li><li>Avis spontanés : Google, réseaux sociaux, forums</li></ul></div>
+    <div class="card tint ink"><h3>Indicateurs (KPI)</h3><ul><li>Taux de réachat : combien reviennent</li><li>Durée moyenne de fidélité</li><li>Taux de recommandation : nouveaux clients venus par bouche-à-oreille. 60 % d’inscriptions sur recommandation est un signe fort</li></ul></div>
+  </div>
+  <p class="note"><span><b>Mesurer pour agir</b> : valoriser ce qui marche, corriger les points faibles, dire aux clients ce qui a changé grâce à eux. Exemple : des recettes d’atelier jugées trop complexes ; on simplifie les étapes et on l’écrit dans la prochaine invitation.</span></p>
+</section>
+
+<section id="reclamations" data-name="Les réclamations" hidden>
+  <p class="lead">Aucun service ne satisfait tout le monde. Une réclamation <b>bien traitée</b> peut renforcer la fidélité.</p>
+  <div id="rec"></div>
+
+  <h2 class="sec">Bonne ou mauvaise réaction ? <small>Exercice</small></h2>
+  <div id="rec-quiz"></div>
+</section>
+
+<section id="fidelisation" data-name="Fidéliser" hidden>
+  <p class="lead">Créer un <b>lien durable</b>. L’expérience client, ce sont les émotions et perceptions à chaque étape du parcours.</p>
+  <div id="fid"></div>
+</section>
+
+<section id="contrat" data-name="Le contrat" hidden>
+  <p class="lead">Un contrat est un <b>accord de volontés</b> entre deux parties ou plus, qui crée des <b>obligations réciproques</b>.</p>
+  <p>Le client bénéficie d’une prestation. Le professionnel respecte les règles de l’art, la confidentialité et le cadre légal.</p>
+
+  <h2 class="sec">Quatre conditions de validité</h2>
+  <div id="val"></div>
+
+  <h2 class="sec">Valable ou contestable ? <small>Exercice</small></h2>
+  <div id="val-quiz"></div>
+
+  <h2 class="sec">Quatre formes</h2>
+  <div class="tbl ink"><table><thead><tr><th>Forme</th><th>Quand</th></tr></thead><tbody>
+    <tr><th>Tacite</th><td>La plus courante : consultation ponctuelle à l’acte. Rendez-vous, suivi, paiement : le contrat existe</td></tr>
+    <tr><th>Oral</th><td>Cas simples. Valable, mais difficile à prouver</td></tr>
+    <tr><th>Écrit</th><td>Recommandé : suivi de plusieurs mois, forfait prépayé, intervention régulière, partenariat, somme importante</td></tr>
+    <tr><th>Convention formalisée</th><td>Obligatoire : partenariats institutionnels, contrat de travail, bail de cabinet</td></tr>
+  </tbody></table></div>
+
+  <h2 class="sec">Les clauses d’un contrat <small>Choisissez une clause</small></h2>
+  <div id="cla"></div>
+  <p class="note"><span>Un contrat clair évite les malentendus : le professionnel s’engage sur un <b>accompagnement</b>, pas sur un résultat garanti.</span></p>
+</section>
+
+<section id="responsabilite" data-name="Responsabilités" hidden>
+  <p class="lead">Conseiller engage : la responsabilité est <b>civile, professionnelle, déontologique</b> et parfois <b>pénale</b>.</p>
+  <div id="resp"></div>
+
+  <h2 class="sec">Quelle responsabilité ? <small>Exercice</small></h2>
+  <div id="resp-quiz"></div>
+</section>
+</main>
+
+<script src="../assets/js/fiches.js?v=20261209b"></script>
+<script src="relation-client.js?v=20261209b"></script>
+<script src="../memos/relation-client.js?v=20261209b"></script>
+</body>
+</html>

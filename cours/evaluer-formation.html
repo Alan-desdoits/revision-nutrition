@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Évaluer et suivre une formation · Révisions nutrition</title>
+<meta name="description" content="Fiches visuelles du cours Évaluation et suivi des formations.">
+<link rel="icon" href="../assets/icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/icone-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/fiches.css?v=20261209b">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="back" href="../index.html">← Tous les cours</a>
+    <div class="top-in">
+      <div>
+        <span class="eyebrow">Fiches visuelles · Formation et relation client</span>
+        <h1 style="--hl:var(--vit-m)">Évaluer et <em>suivre</em> une formation</h1>
+        <p class="sub">Mesurer ce qui est appris, ressenti et appliqué, puis prolonger la formation et l’améliorer.</p>
+      </div>
+      <div class="legend"><span class="ink">Méthode</span><span class="vit">Évaluation</span><span class="good-f">Suivi</span></div>
+    </div>
+  </div>
+</header>
+
+<nav class="fnav" aria-label="Fiches du cours">
+  <div class="wrap">
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <label class="quiz-toggle"><input type="checkbox" class="switch" id="quiz"><span>Cacher <span class="long">les chiffres</span></span></label>
+  </div>
+  <div class="quiz-banner" id="quiz-banner" hidden>Mode révision : touchez une case grise ou un graphique flou pour le révéler.</div>
+</nav>
+
+<main class="fiche wrap" id="main">
+
+<section id="finalites" data-name="Pourquoi évaluer">
+  <p class="lead">Évaluer, c’est apprécier l'<b>efficacité</b> de la formation, la <b>qualité</b> de la transmission et l'<b>impact</b> sur les pratiques.</p>
+  <div class="g3">
+    <div class="card tint vit"><h3>Vérifier les acquis</h3><p>Les objectifs sont-ils atteints ? Les compétences visées sont-elles là ?</p></div>
+    <div class="card tint glu"><h3>Recueillir le ressenti</h3><p>Satisfaction et difficultés : de quoi ajuster contenu, rythme, méthodes.</p></div>
+    <div class="card good"><h3>Mesurer l’impact</h3><p>Les pratiques changent-elles ?</p></div>
+  </div>
+
+  <h2 class="sec">L’impact, en nutrition</h2>
+  <div class="tbl good-f"><table><thead><tr><th>Public</th><th>Changement à observer</th></tr></thead><tbody>
+    <tr><th>Professionnel de santé</th><td>Un nouveau discours auprès des patients</td></tr>
+    <tr><th>Restauration</th><td>De nouvelles règles d’hygiène</td></tr>
+    <tr><th>Consommateur</th><td>Des choix plus équilibrés</td></tr>
+  </tbody></table></div>
+  <p class="note"><span>L’analyse s’adapte au public et au cadre. L’évaluation nourrit l'<b>amélioration continue</b>.</span></p>
+</section>
+
+<section id="outils" data-name="Les outils" hidden>
+  <p class="lead">Combiner des outils <b>immédiats</b> (pendant) et <b>différés</b> (après).</p>
+  <div id="out"></div>
+
+  <h2 class="sec">Pendant ou après ? <small>Exercice</small></h2>
+  <div id="out-quiz"></div>
+
+  <h2 class="sec">Les indicateurs à croiser</h2>
+  <div class="pills ink"><span>Taux de réussite</span><span>Niveau de satisfaction</span><span>Progression individuelle ou collective</span><span>Taux d’application dans la pratique</span></div>
+</section>
+
+<section id="niveaux" data-name="Quatre niveaux" hidden>
+  <p class="lead">Du plus <b>immédiat</b> au plus <b>long</b> à mesurer.</p>
+  <div class="tbl vit"><table><thead><tr><th>Niveau</th><th>Question</th><th>Quand et comment</th></tr></thead><tbody>
+    <tr><th>Acquisition</th><td>Qu’ont-ils appris ? Savoirs et savoir-faire</td><td>Tout de suite : efficacité pédagogique immédiate</td></tr>
+    <tr><th>Satisfaction</th><td>Qu’ont-ils ressenti ?</td><td>Questionnaire à chaud ; ne dit rien des acquis réels</td></tr>
+    <tr><th>Transfert</th><td>Appliquent-ils ?</td><td>Suivi à moyen terme</td></tr>
+    <tr><th>Impact</th><td>Quels résultats globaux ?</td><td>Indicateurs concrets, dans la durée</td></tr>
+  </tbody></table></div>
+
+  <h2 class="sec">Quel niveau ? <small>Exercice</small></h2>
+  <div id="niv-quiz"></div>
+</section>
+
+<section id="formes" data-name="Quatre formes" hidden>
+  <p class="lead">La forme dépend du <b>moment</b> et du <b>but</b>.</p>
+  <div id="for-seg"></div>
+  <div class="result vit" id="for" aria-live="polite"></div>
+
+  <h2 class="sec">Quelle forme ? <small>Exercice</small></h2>
+  <div id="for-quiz"></div>
+</section>
+
+<section id="suivi" data-name="Le suivi" hidden>
+  <p class="lead">Une formation ne s’arrête pas à la dernière séance : la <b>continuité pédagogique</b> consolide les acquis.</p>
+  <div id="sui"></div>
+
+  <h2 class="sec">Exemple : « Nutrition et équilibre alimentaire en restauration scolaire »</h2>
+  <div id="ex"></div>
+</section>
+
+<section id="agir" data-name="Agir" hidden>
+  <p class="lead">Évaluer n’a de sens que si les résultats mènent à des <b>décisions</b>.</p>
+
+  <h2 class="sec">Que décider ? <small>Choisissez un constat</small></h2>
+  <div id="dec"></div>
+
+  <h2 class="sec">À vous <small>Exercice</small></h2>
+  <div id="dec-quiz"></div>
+</section>
+</main>
+
+<script src="../assets/js/fiches.js?v=20261209b"></script>
+<script src="evaluer-formation.js?v=20261209b"></script>
+<script src="../memos/evaluer-formation.js?v=20261209b"></script>
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Concevoir et animer une formation · Révisions nutrition</title>
+<meta name="description" content="Fiches visuelles du cours Conception et animation dactions de formation.">
+<link rel="icon" href="../assets/icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/icone-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/fiches.css?v=20261209b">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="back" href="../index.html">← Tous les cours</a>
+    <div class="top-in">
+      <div>
+        <span class="eyebrow">Fiches visuelles · Formation et relation client</span>
+        <h1 style="--hl:var(--vit-m)">Concevoir et <em>animer</em> une formation</h1>
+        <p class="sub">Du scénario pédagogique au jour J : progression, méthodes, supports, fiche pédagogique, logistique et animation.</p>
+      </div>
+      <div class="legend"><span class="ink">Organisation</span><span class="vit">Pédagogie</span><span class="good-f">Bonnes pratiques</span></div>
+    </div>
+  </div>
+</header>
+
+<nav class="fnav" aria-label="Fiches du cours">
+  <div class="wrap">
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <label class="quiz-toggle"><input type="checkbox" class="switch" id="quiz"><span>Cacher <span class="long">les chiffres</span></span></label>
+  </div>
+  <div class="quiz-banner" id="quiz-banner" hidden>Mode révision : touchez une case grise ou un graphique flou pour le révéler.</div>
+</nav>
+
+<main class="fiche wrap" id="main">
+
+<section id="scenario" data-name="Le scénario">
+  <p class="lead">Concevoir une action pédagogique, c’est <b>organiser</b> le déroulement et relier la <b>théorie</b> aux <b>pratiques professionnelles</b>.</p>
+  <p>Ateliers pratiques, formations de professionnels, campagnes de prévention : le but est de promouvoir une alimentation saine, équilibrée et durable.</p>
+
+  <h2 class="sec">Une progression logique</h2>
+  <div class="pipe p4 vit">
+    <div class="stn"><span class="num-step" data-nohide>1</span><h4>Du général au pratique</h4><p>D’abord les repères et l’équilibre, puis menus, étiquettes, plans alimentaires. Du simple au complexe, sans surcharge.</p></div>
+    <div class="stn"><span class="num-step" data-nohide>2</span><h4>Des séquences courtes</h4><p>Un découpage ciblé plutôt qu’un bloc massif.</p></div>
+    <div class="stn"><span class="num-step" data-nohide>3</span><h4>Un objectif par séquence</h4><p>« Comprendre la structure d’un repas équilibré », puis « appliquer ces principes à un menu de restauration collective ».</p></div>
+    <div class="stn"><span class="num-step" data-nohide>4</span><h4>Des synthèses</h4><p>Des transitions claires qui consolident et gardent le fil.</p></div>
+  </div>
+  <p>Certains thèmes demandent plus de temps, surtout avec un exercice (étiquette, menu, atelier culinaire). D’autres passent en module rapide, comme le rappel de notions déjà connues.</p>
+
+  <h2 class="sec">Trois apports à alterner</h2>
+  <div class="g3">
+    <div class="card tint ink"><h3>Théorie</h3><p>Le socle : recommandations officielles, repères, principes d’équilibre.</p></div>
+    <div class="card tint vit"><h3>Pratique</h3><p>Transformer les connaissances en compétences : étiquette, menu, atelier culinaire.</p></div>
+    <div class="card good"><h3>Échanges</h3><p>Discussion, retours d’expérience, travail en groupe : des points de vue variés.</p></div>
+  </div>
+
+  <h2 class="sec">Vérifiez votre rythme <small>Réglez la durée des séquences</small></h2>
+  <div class="card ink"><label class="field" data-nohide><span>Apport magistral : <b id="mag-v"></b></span><input type="range" id="mag" min="5" max="90" step="5" value="45" aria-label="Durée de l’apport magistral"></label><label class="field" data-nohide><span>Temps avant la pause : <b id="pau-v"></b></span><input type="range" id="pau" min="30" max="180" step="15" value="120" aria-label="Temps avant la pause"></label><div class="result" id="ryt" aria-live="polite"></div></div>
+</section>
+
+<section id="methodes" data-name="Les méthodes" hidden>
+  <p class="lead">Exposer pour <b>transmettre</b>, démontrer pour <b>illustrer</b>, faire participer pour <b>impliquer</b>, expérimenter pour <b>ancrer</b>.</p>
+  <div id="met"></div>
+
+  <h2 class="sec">Quelle méthode ? <small>Exercice</small></h2>
+  <div id="met-quiz"></div>
+
+  <h2 class="sec">Trois critères de choix</h2>
+  <div class="tbl vit"><table><thead><tr><th>Critère</th><th>Situation</th><th>À privilégier</th></tr></thead><tbody>
+    <tr><th>Objectif</th><td>Transmettre des connaissances</td><td>Exposé</td></tr>
+    <tr><th>Objectif</th><td>Développer une pratique</td><td>Démonstration, mise en situation</td></tr>
+    <tr><th>Objectif</th><td>Réfléchir, partager</td><td>Méthodes participatives</td></tr>
+    <tr><th>Public</th><td>Expérimenté</td><td>Échanges, mises en situation</td></tr>
+    <tr><th>Public</th><td>Débutant</td><td>Apports structurés et activités guidées</td></tr>
+    <tr><th>Moyens</th><td>Présentiel avec cuisine pédagogique</td><td>Ateliers pratiques</td></tr>
+    <tr><th>Moyens</th><td>À distance</td><td>Exposés interactifs, quiz, études de cas</td></tr>
+  </tbody></table></div>
+  <p>Budget, temps, salles et matériel comptent aussi.</p>
+</section>
+
+<section id="impliquer" data-name="Impliquer" hidden>
+  <p class="lead">Les apprenants ne sont pas des récepteurs passifs : ils <b>construisent</b> le savoir.</p>
+  <div class="grid">
+    <div class="card good"><h3>Responsabiliser</h3><p>Confier un rôle : présenter, restituer, animer un mini-débat.</p></div>
+    <div class="card good"><h3>Stimuler l’esprit critique</h3><p>Dilemmes nutritionnels, comparaisons de produits.</p></div>
+    <div class="card good"><h3>Valoriser l’expérience</h3><p>Partir de situations vécues au travail.</p></div>
+    <div class="card good"><h3>Produire ensemble</h3><p>Affiche de prévention, plan de menus, capsule pédagogique.</p></div>
+  </div>
+
+  <h2 class="sec">Bonnes pratiques</h2>
+  <div class="pipe p3 good-f">
+    <div class="stn"><span class="num-step" data-nohide>1</span><h4>Varier les formats</h4><p>Un quiz rapide, un échange en binôme, puis un travail collectif.</p></div>
+    <div class="stn"><span class="num-step" data-nohide>2</span><h4>Laisser du temps de feedback</h4><p>Qu’avez-vous retenu ? Comment l’appliquer ?</p></div>
+    <div class="stn"><span class="num-step" data-nohide>3</span><h4>Donner une autonomie progressive</h4><p>D’abord des exercices guidés, puis un mini-projet en groupe.</p></div>
+  </div>
+</section>
+
+<section id="supports" data-name="Les supports" hidden>
+  <p class="lead">Un bon support aide à <b>comprendre</b> et à <b>mémoriser</b>. Son ennemi : la <b>surcharge</b>.</p>
+  <div id="sup"></div>
+
+  <h2 class="sec">Quel support ? <small>Exercice</small></h2>
+  <div id="sup-quiz"></div>
+  <p class="note"><span>Choisissez ce qui doit absolument apparaître, puis complétez à l’oral ou par une mise en situation.</span></p>
+</section>
+
+<section id="fiche" data-name="Fiche pédagogique" hidden>
+  <p class="lead">Le <b>mode d’emploi</b> de la séance : il prépare en amont et sert de repère le jour J.</p>
+  <div class="tbl ink"><table><thead><tr><th>Rubrique</th><th>Contenu</th></tr></thead><tbody>
+    <tr><th>Objectifs</th><td>Ce que les participants sauront faire : « savoir analyser l’étiquetage nutritionnel d’un produit »</td></tr>
+    <tr><th>Durée et rythme</th><td>Temps par séquence ; alternance théorie, échanges, pratique</td></tr>
+    <tr><th>Contenu</th><td>Les notions clés, sans tout détailler</td></tr>
+    <tr><th>Méthodes</th><td>Exposé, étude de cas, atelier culinaire, quiz</td></tr>
+    <tr><th>Supports</th><td>Diaporama, livret, fiche technique, plateforme, matériel culinaire</td></tr>
+    <tr><th>Évaluation</th><td>Questions, restitution, mini-quiz, observation</td></tr>
+  </tbody></table></div>
+
+  <h2 class="sec">À vous : rédigez une fiche <small>Sujet d’entraînement du cours</small></h2>
+  <div class="card tint vit"><p>Concevez une formation fictive, comme si elle devait vraiment avoir lieu (santé, restauration collective, école, grand public), pour sensibiliser à une alimentation saine et adaptée.</p><p>Cochez les éléments présents dans votre fiche.</p><div id="chk" data-nohide></div><div class="result" id="chk-out" aria-live="polite"></div></div>
+</section>
+
+<section id="jour" data-name="Le jour J" hidden>
+  <p class="lead">Anticiper <b>le lieu, le matériel et le temps</b>, puis rester flexible.</p>
+  <div id="log"></div>
+
+  <h2 class="sec">Animer</h2>
+  <div class="pipe p3 good-f">
+    <div class="stn"><span class="num-step" data-nohide>1</span><h4>Créer une dynamique dès le début</h4><p>Un brise-glace, un tour de table rapide ou une question sur les attentes : la confiance s’installe.</p></div>
+    <div class="stn"><span class="num-step" data-nohide>2</span><h4>Observer et s’adapter</h4><p>Fatigue, inattention, désintérêt : raccourcir une explication ou passer à une activité interactive.</p></div>
+    <div class="stn"><span class="num-step" data-nohide>3</span><h4>Gérer les imprévus</h4><p>Question complexe, désaccord, panne : prévoir activités alternatives et ressources complémentaires.</p></div>
+  </div>
+
+  <h2 class="sec">Que faites-vous ?</h2>
+  <div class="g2">
+    <div class="card reveal-card"><h3>Le vidéoprojecteur ne marche pas.</h3><button type="button" class="chip ink" data-reveal>Voir la réponse</button><div class="answer" hidden><p>Le plan B : une version papier des supports. Mieux encore, arriver en avance pour tester la prise HDMI, le son et la projection.</p></div></div>
+    <div class="card reveal-card"><h3>L’attention baisse en milieu de séance.</h3><button type="button" class="chip ink" data-reveal>Voir la réponse</button><div class="answer" hidden><p>Raccourcir l’explication, proposer une activité plus interactive et vérifier que la dernière pause date de moins de 1 h 30.</p></div></div>
+  </div>
+</section>
+</main>
+
+<script src="../assets/js/fiches.js?v=20261209b"></script>
+<script src="animer-formation.js?v=20261209b"></script>
+<script src="../memos/animer-formation.js?v=20261209b"></script>
+</body>
+</html>

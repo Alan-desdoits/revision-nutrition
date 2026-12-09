@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Choisir ses fournisseurs · Révisions nutrition</title>
+<meta name="description" content="Fiches visuelles du cours Choix des fournisseurs.">
+<link rel="icon" href="../assets/icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/icone-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/fiches.css?v=20261209b">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="back" href="../index.html">← Tous les cours</a>
+    <div class="top-in">
+      <div>
+        <span class="eyebrow">Fiches visuelles · Système alimentaire et durabilité</span>
+        <h1 style="--hl:var(--ink-s)">Choisir ses <em>fournisseurs</em></h1>
+        <p class="sub">Producteurs, matières premières, matériels : les critères à vérifier, les preuves à demander, la méthode pour choisir et suivre.</p>
+      </div>
+      <div class="legend"><span class="ink">Méthode</span><span class="good-f">Preuves et engagements</span><span class="bad-f">Signaux d’alerte</span></div>
+    </div>
+  </div>
+</header>
+
+<nav class="fnav" aria-label="Fiches du cours">
+  <div class="wrap">
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <label class="quiz-toggle"><input type="checkbox" class="switch" id="quiz"><span>Cacher <span class="long">les chiffres</span></span></label>
+  </div>
+  <div class="quiz-banner" id="quiz-banner" hidden>Mode révision : touchez une case grise ou un graphique flou pour le révéler.</div>
+</nav>
+
+<main class="fiche wrap" id="main">
+
+<section id="criteres" data-name="Critères sanitaires">
+  <p class="lead">Le premier critère : une <b>qualité constante</b> et une <b>sécurité sanitaire</b> irréprochable, prouvées par des documents.</p>
+  <p>Le choix d’un producteur, d’un produit ou d’un matériel ne repose plus seulement sur le prix : il intègre la durabilité, la traçabilité et l’éthique. Le but : un approvisionnement fiable et des relations de collaboration durables.</p>
+
+  <h2 class="sec">Ce qu’il faut vérifier <small>Exigence, preuves, alertes</small></h2>
+  <div id="crit"></div>
+
+  <h2 class="sec">Preuve ou signal d’alerte ? <small>Exercice</small></h2>
+  <div id="crit-quiz"></div>
+</section>
+
+<section id="reception" data-name="Réception" hidden>
+  <p class="lead">À la livraison, on <b>contrôle</b> : températures avec une sonde, lots, étiquettes, état des produits.</p>
+
+  <h2 class="sec">Contrôler une livraison <small>Choisissez un produit, réglez la température</small></h2>
+  <div class="card ink"><div id="temp-seg"></div><label class="field" data-nohide><span>Température relevée : <b id="temp-v"></b></span><input type="range" id="temp" min="-25" max="10" step="1" value="3" aria-label="Température relevée"></label><div class="result" id="temp-out" aria-live="polite"></div></div>
+  <div class="tbl ink"><table><thead><tr><th>Produit</th><th>Température à la livraison</th></tr></thead><tbody>
+    <tr><th>Produits réfrigérés</th><td>Entre 0 et +4 °C</td></tr>
+    <tr><th>Viandes hachées</th><td>+2 °C maximum</td></tr>
+    <tr><th>Poissons sous glace</th><td>Entre 0 et +2 °C</td></tr>
+    <tr><th>Surgelés</th><td><span class='num hideable'>-18 °C</span> ou moins</td></tr>
+  </tbody></table></div>
+
+  <h2 class="sec">Critères microbiologiques <small>Règlement CE 2073/2005</small></h2>
+  <div class="g2">
+    <div class="card tint bad-f"><span class="tag">Salmonella</span><div class="big">Absence <small>dans 25 g</small></div><p>Pour les produits prêts à consommer.</p></div>
+    <div class="card tint bad-f"><span class="tag">Listeria monocytogenes</span><div class="big">&lt; 100 <small>UFC/g</small></div><p>À la fin de vie du produit.</p></div>
+  </div>
+  <p>Des seuils existent aussi pour <i>E. coli</i> et <i>Staphylococcus aureus</i>.</p>
+
+  <h2 class="sec">En cas d’écart</h2>
+  <div class="pipe p4 bad-f">
+    <div class="stn"><span class="num-step" data-nohide>1</span><h4>Isoler</h4><p>Dépassement de température : lot en quarantaine, voire rejeté.</p></div>
+    <div class="stn"><span class="num-step" data-nohide>2</span><h4>Écrire</h4><p>Une fiche de non-conformité par incident : température, étiquetage, produit abîmé.</p></div>
+    <div class="stn"><span class="num-step" data-nohide>3</span><h4>Corriger</h4><p>Une action corrective documentée par le fournisseur.</p></div>
+    <div class="stn"><span class="num-step" data-nohide>4</span><h4>Suivre</h4><p>Revues régulières. Récidive ou refus de coopérer : rupture possible.</p></div>
+  </div>
+</section>
+
+<section id="cadre" data-name="Cadre légal et normes" hidden>
+  <p class="lead">Un fournisseur hors règles expose son client à des <b>sanctions</b>, à un <b>retrait de lots</b>, voire à des <b>poursuites</b>.</p>
+  <div class="g2">
+    <div class="card bad"><span class="tag">Obligatoire</span><h3>La réglementation</h3><ul><li><b>Paquet Hygiène européen</b> (CE 178/2002, 852/2004, 853/2004…) : sécurité, traçabilité, bonnes pratiques d’hygiène</li><li><b>Règles nationales</b> : arrêtés sanitaires, agrément de certains établissements</li><li><b>Droit de la consommation</b> : étiquetage, mentions obligatoires, composition, date limite</li></ul></div>
+    <div class="card good"><span class="tag">Volontaire</span><h3>Les normes et labels</h3><ul><li><b>ISO 22000</b> : sécurité des denrées, fondée sur l’HACCP</li><li><b>IFS et BRC</b> : référentiels privés exigés par la grande distribution</li><li><b>AB, Label Rouge, Fairtrade</b> : démarche éthique et durable</li></ul></div>
+  </div>
+
+  <h2 class="sec">Obligatoire ou volontaire ? <small>Exercice</small></h2>
+  <div id="cadre-quiz"></div>
+
+  <h2 class="sec">Les documents à demander</h2>
+  <div class="grid">
+    <div class="card"><h3>Agrément</h3><p>Certificat d’agrément sanitaire ou d’immatriculation selon l’activité (abattoir, atelier de transformation).</p></div>
+    <div class="card"><h3>Analyses</h3><p>Résultats microbiologiques et physico-chimiques à jour.</p></div>
+    <div class="card"><h3>Fiches</h3><p>Fiche technique et fiche de données de sécurité de chaque produit.</p></div>
+    <div class="card"><h3>Audits</h3><p>Rapports internes ou externes de conformité aux référentiels.</p></div>
+  </div>
+  <p class="note"><span>Archivez ces documents : vous devez pouvoir justifier vos choix auprès des autorités de contrôle.</span></p>
+</section>
+
+<section id="engagements" data-name="Engagements" hidden>
+  <p class="lead">Acheter, c’est aussi exprimer des <b>valeurs</b>. Trois dimensions comptent.</p>
+  <div class="g3">
+    <div class="card tint glu"><span class="tag">Équité</span><h3>Des échanges justes</h3><p>Une rémunération juste et stable des producteurs. Commerce équitable et circuits courts permettent de vivre dignement, d’investir dans des pratiques durables et valorisent les savoir-faire locaux.</p></div>
+    <div class="card tint pro"><span class="tag">Social</span><h3>Des conditions de travail dignes</h3><p>Droits humains, sécurité, dignité des travailleurs. Des labels sociaux existent. Cette vigilance limite les risques de travail précaire ou forcé.</p></div>
+    <div class="card good"><span class="tag">Environnement</span><h3>Moins d’impact</h3><ul><li>Réduire l’empreinte carbone du transport</li><li>Choisir des pratiques favorables à la biodiversité</li><li>Limiter les emballages plastiques</li><li>Favoriser les matériaux recyclables</li></ul></div>
+  </div>
+
+  <h2 class="sec">Quelle dimension ? <small>Exercice</small></h2>
+  <div id="eng-quiz"></div>
+</section>
+
+<section id="methode" data-name="Méthode de sélection" hidden>
+  <p class="lead">Une méthode structurée évite les choix arbitraires : on part du <b>besoin</b>, on compare sur une <b>base identique</b>.</p>
+  <div id="etp"></div>
+
+  <h2 class="sec">La grille de notation <small>Réglez l’importance et les notes</small></h2>
+  <p>Chaque fournisseur est noté sur des critères hiérarchisés. Essayez : le moins cher n’est pas toujours le premier.</p>
+  <div class="card ink" data-nohide><div class="tbl ink"><table id="grille"></table></div><div id="grille-out" aria-live="polite"></div></div>
+
+  <h2 class="sec">La négociation porte sur quatre points</h2>
+  <div class="grid">
+    <div class="card tint glu"><h3>Les aspects financiers</h3><p>Ajustement des prix, modalités de paiement, réductions pour volume.</p></div>
+    <div class="card tint eau"><h3>Les conditions logistiques</h3><p>Délais de livraison, pénalités de retard, modalités de transport.</p></div>
+    <div class="card good"><h3>La qualité et la conformité</h3><p>Niveaux de tolérance, tests supplémentaires, service après-vente.</p></div>
+    <div class="card tint ink"><h3>Les engagements contractuels</h3><p>Durée du contrat, exclusivités éventuelles, possibilités de reconduction.</p></div>
+  </div>
+  <p class="note"><span>Le but n’est pas seulement le prix le plus bas, mais une relation <b>équilibrée et durable</b>.</span></p>
+</section>
+
+<section id="suivi" data-name="Suivi" hidden>
+  <p class="lead">Choisir ne suffit pas : on vérifie <b>dans le temps</b> que les engagements sont tenus.</p>
+
+  <h2 class="sec">Cinq familles d’indicateurs (KPI)</h2>
+  <div class="tbl ink"><table><thead><tr><th>Indicateur</th><th>Ce qu’on mesure</th></tr></thead><tbody>
+    <tr><th>Délais</th><td>Respect des échéances, fréquence des retards</td></tr>
+    <tr><th>Qualité</th><td>Taux de non-conformité, retours clients, contrôles qualité</td></tr>
+    <tr><th>Collaboration</th><td>Réactivité, disponibilité, résolution des problèmes</td></tr>
+    <tr><th>Finances</th><td>Tarifs négociés respectés, factures exactes</td></tr>
+    <tr><th>RSE</th><td>Normes environnementales et sociales respectées</td></tr>
+  </tbody></table></div>
+  <div class="g2">
+    <div class="card tint ink"><h3>Revues périodiques</h3><ul><li>Réunions annuelles ou semestrielles</li><li>Bilans de performance à partir des indicateurs</li><li>Échanges sur les difficultés et les pistes</li></ul></div>
+    <div class="card good"><h3>Amélioration continue</h3><ul><li>Proposer des axes d’amélioration</li><li>Identifier les bonnes pratiques</li><li>Accompagner la montée en compétence</li></ul></div>
+  </div>
+  <p>Le suivi ne sert pas qu’à sanctionner. En cas de défaillance répétée, l’entreprise réévalue la collaboration et peut relancer une sélection.</p>
+</section>
+</main>
+
+<script src="../assets/js/fiches.js?v=20261209b"></script>
+<script src="fournisseurs.js?v=20261209b"></script>
+<script src="../memos/fournisseurs.js?v=20261209b"></script>
+</body>
+</html>
