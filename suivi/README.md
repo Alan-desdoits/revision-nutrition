@@ -32,7 +32,7 @@ Mis à jour à chaque passe d'intégration. Un document passe dans `documents/fi
 | Toxicologie - comprendre et prévenir les risques chimiques.docx | [toxicologie](../cours/toxicologie.html) | Intégré | Complète (texte et images) ; version redéposée identique | [toxicologie.md](toxicologie.md) | 2026-12-09 |
 | Alimentation du sportif.docx | [sportif](../cours/sportif.html) | Intégré | Complète (texte et images) | [sportif.md](sportif.md) | 2026-12-09 |
 | Les régimes spécifiques.docx | [regimes-specifiques](../cours/regimes-specifiques.html) | Intégré | Complète (texte et images) | [regimes-specifiques.md](regimes-specifiques.md) | 2026-12-09 |
-| Troubles du comportement alimentaire.docx | [tca](../cours/tca.html) | Intégré | Contenu intégré, sauf détails à risque laissés de côté par prudence (à valider) | [tca.md](tca.md) | 2026-12-09 |
+| Troubles du comportement alimentaire.docx | [tca](../cours/tca.html) | Intégré | Contenu intégré, sauf détails à risque laissés de côté par prudence (validé) | [tca.md](tca.md) | 2026-12-09 |
 | Réglementation en sécurité sanitaire.docx | [reglementation-sanitaire](../cours/reglementation-sanitaire.html) | Intégré | Complète (texte et images) | [reglementation-sanitaire.md](reglementation-sanitaire.md) | 2026-12-09 |
 | La nutrivigilance.docx | [nutrivigilance](../cours/nutrivigilance.html) | Intégré | Complète (texte et images) | [nutrivigilance.md](nutrivigilance.md) | 2026-12-09 |
 | Information et communication réglementaire.docx | [communication-reglementaire](../cours/communication-reglementaire.html) | Intégré | Complète (texte et images) | [communication-reglementaire.md](communication-reglementaire.md) | 2026-12-09 |

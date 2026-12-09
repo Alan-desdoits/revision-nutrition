@@ -21,7 +21,7 @@
 
 ## Points signalés dans le document
 
-- **Laissé de côté par prudence, à valider** : la façon de provoquer les vomissements, les produits détournés, le détail des rituels de portions, le pourcentage de poids perdu et la part de calories éliminée par les purges. Ces détails n’aident pas à repérer ou orienter et peuvent nuire à une personne vulnérable. Les comportements restent nommés.
+- **Laissé de côté par prudence, validé le 2026-12-09** : la façon de provoquer les vomissements, les produits détournés, le détail des rituels de portions, le pourcentage de poids perdu et la part de calories éliminée par les purges. Ces détails n’aident pas à repérer ou orienter et peuvent nuire à une personne vulnérable. Les comportements restent nommés.
 - Hoek (2003) : 8 pour 100 000 en population générale, et 0,10 à 12,0 selon les études. Les deux sont repris.
 - Chez les hommes, 15,7 pour 100 000 dépasse le taux général alors que le cours dit les femmes plus touchées : il s’agit d’une seule étude, signalée comme telle.
 - Orthorexie : le tableau dit « poids stable », la liste des conséquences « perte de poids importante ». Les deux sont repris.
