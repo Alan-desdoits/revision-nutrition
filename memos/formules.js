@@ -75,4 +75,23 @@ Fiches.memo([
         kv: [["Avant 6 mois", "120 mL/kg/j, couverts par le lait"], ["Exemple", "6 kg × 120 ≈ 720 mL"]] },
     ],
   },
+  {
+    onglet: "Cas corrigés : Bernard et Joana",
+    blocs: [
+      { t: "La méthode en kJ", k: "ink", f: ["AET = DEJ = MB × NAP", "Grammes = AET × % ÷ kJ par gramme"],
+        p: ["Protéines 10 à 20 %, lipides 35 à 40 %, glucides 40 à 55 % dont 10 % de produits sucrés. 17 kJ/g pour les protéines et les glucides, 38 kJ/g pour les lipides."] },
+      { t: "Bernard", k: "ink", p: ["42 ans, 1,85 m, 78 kg, comptable sans activité physique : NAP <b>1,4</b>."],
+        kv: [["MB", "1,083 × 78<sup>0,48</sup> × 1,85<sup>0,50</sup> × 42<sup>−0,13</sup> = 7,33 MJ"], ["DEJ", "7,33 × 1,4 = 10,262 MJ, soit <b>10 262 kJ</b>"], ["Protéines", "1 026,2 à 2 052,4 kJ ÷ 17 = <b>60,4 à 120,7 g</b> ; au poids, 0,83 × 78 = 64,7 g"], ["Lipides", "3 591,7 à 4 104,8 kJ ÷ 38 = <b>94,5 à 108 g</b>"], ["Glucides", "4 104,8 à 5 644,1 kJ ÷ 17 = <b>241,5 à 332 g</b>, dont 60,4 g de produits sucrés"]] },
+      { t: "Joana", k: "ink", p: ["25 ans, 1,68 m, 56 kg, étudiante, sport 2 à 3 fois par semaine : NAP <b>1,5</b>."],
+        kv: [["MB", "0,963 × 56<sup>0,48</sup> × 1,68<sup>0,50</sup> × 25<sup>−0,13</sup> = 5,67 MJ"], ["DEJ", "5,67 × 1,5 = 8,505 MJ, soit <b>8 505 kJ</b>"], ["Protéines", "850,5 à 1 701 kJ ÷ 17 = <b>50 à 100,1 g</b> ; au poids, 0,83 × 56 = 46,5 g"], ["Lipides", "2 976,8 à 3 402 kJ ÷ 38 = <b>78,3 à 89,5 g</b>"], ["Glucides", "3 402 à 4 677,8 kJ ÷ 17 = <b>200,1 à 275,2 g</b>, dont 50 g de produits sucrés"]] },
+    ],
+  },
+  {
+    onglet: "La ration de Bernard",
+    blocs: [
+      { t: "La ration et sa répartition", k: "ink", table: [["Aliment (g)", "Jour", "Protéines", "Lipides", "Glucides", "P.-déj.", "Déjeuner", "Dîner"], ["Lait ½ écrémé", "250", "8", "4", "11,5", "125", "125", "–"], ["Fromage", "40", "8", "8,8", "–", "–", "–", "40"], ["VPO", "200", "36", "20", "–", "–", "150", "50"], ["Pain", "125", "10", "1,25", "70", "80", "20", "25"], ["Produits céréaliers", "120", "12", "–", "90", "20", "40", "60"], ["Légumes", "450", "4,5", "–", "22,5", "–", "200", "250"], ["Fruits", "300", "–", "–", "36", "75", "150", "75"], ["Beurre", "25", "–", "20,5", "–", "10", "10", "5"], ["Huile", "50", "–", "50", "–", "10", "15", "25"], ["Produits sucrés", "60", "–", "–", "60", "20", "20", "20"], ["<b>Total (g)</b>", "1 620", "<b>78,5</b>", "<b>104,55</b>", "<b>290</b>", "", "", ""], ["<b>Total (kJ)</b>", "10 237,4", "1 334,5", "3 972,9", "4 930", "", "", ""], ["<b>% de l’AET</b>", "100 %", "13,04 %", "38,8 %", "48,16 %", "20 à 25 %", "35 à 40 %", "35 à 40 %"], ["<b>Total (kcal)</b>", "2 449,1", "319,2", "950,5", "1 179,4", "", "", ""]],
+        retenir: "La ration couvre le besoin (10 237 kJ pour 10 262) et les trois macronutriments sont dans les repères." },
+      { t: "Deux menus", k: "ink", table: [["Repas", "Menu 1", "Menu 2"], ["Petit-déjeuner", "1 yaourt, muesli, pain et beurre, 1 kiwi, 1 thé ou 1 café", "Riz au lait, pain grillé avec beurre de cacahuète, ½ banane, 1 thé ou 1 café"], ["Déjeuner", "Poulet aux champignons à la crème, pâtes, pain, 1 pomme, 1 yaourt aux fruits", "Poisson en papillote, gratin de légumes et quinoa, 1 poire, pain, 1 panna cotta"], ["Dîner", "Chakchouka (tomate, oignon, œuf, feta), riz, pain, 1 clémentine, 2 carrés de chocolat", "Salade composée (mozzarella, jambon sec, croûtons de pain, boulgour, légumes crus, assaisonnement), 3 prunes, 2 carrés de chocolat"]] },
+    ],
+  },
 ]);

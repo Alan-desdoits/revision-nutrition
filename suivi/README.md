@@ -44,6 +44,7 @@ Mis à jour à chaque passe d'intégration. Un document passe dans `documents/fi
 | Conception et animation dactions de formation.docx | [animer-formation](../cours/animer-formation.html) | Intégré | Complète (texte et images) | [animer-formation.md](animer-formation.md) | 2026-12-09 |
 | Évaluation et suivi des formations.docx | [evaluer-formation](../cours/evaluer-formation.html) | Intégré | Complète (texte et images) | [evaluer-formation.md](evaluer-formation.md) | 2026-12-09 |
 | Relation client et satisfaction.docx | [relation-client](../cours/relation-client.html) | Intégré | Complète (texte et images) | [relation-client.md](relation-client.md) | 2026-12-09 |
+| Exemple Calcul de besoins nutritionnels de Bernard et Joana.docx | [formules](../cours/formules.html) | Intégré | Complète (texte, aucune image) | [bernard-joana.md](bernard-joana.md) | 2026-12-18 |
 | Micronutriments - fiches visuelles (ancienne version).html | (remplacée par la page Micronutriments) | Archivé | Ancienne page, conservée pour mémoire | – | 2026-10-15 |
 
 ## Écarts entre les cours
@@ -87,6 +88,8 @@ Les cours ne donnent pas toujours les mêmes chiffres. Chaque page garde **les c
 | Protéines de l'adulte | 0,8 à 1,2 g/kg/j · 0,8 g/kg/j (sédentaire) | Macronutriments, Déterminants · Régimes spécifiques |
 | Calcium de l'adulte | ≈ 900 mg · environ 1 g par jour | Micronutriments · Alimentation du sportif |
 | Végétaux aux protéines complètes | quinoa seul · soja et quinoa · soja, quinoa et amarante | Alimentation du sportif · Régimes spécifiques · Macronutriments |
+| Énergie du dîner | 35 à 40 % · 30 à 35 % | Cas Bernard et Joana, Composition des repas · Plans et menus |
+| Protéines de l'adulte (cas pratique) | 0,83 g/kg/j · 0,8 à 1,2 g/kg/j | Cas Bernard et Joana · Déterminants, Macronutriments |
 | Avoine et gluten | à exclure · contient « parfois » du gluten | Alimentation du sportif · Régimes spécifiques |
 
 ## Légende des statuts
@@ -97,7 +100,7 @@ Les cours ne donnent pas toujours les mêmes chiffres. Chaque page garde **les c
 
 ## Page transversale : Formules du cas client
 
-Page `cours/formules.html` (groupe Mémo de l’accueil), sans document source propre : elle réunit les formules déjà présentes dans les cours, avec leurs chiffres. Trois onglets : Pas à pas (formule + exemple du cours), Calculateur (profil réglable, calcul détaillé), S’entraîner (cas tiré au hasard, vérification et correction). Deux fiches bristol (`fiches/formules.js`). Mémo A4 imprimé (`memos/formules.js`), comme les autres cours : bouton « Fiche de révision » et Cmd + P.
+Page `cours/formules.html` (groupe Mémo de l’accueil), elle réunit les formules déjà présentes dans les cours, avec leurs chiffres. Cinq onglets : Pas à pas (formule + exemple du cours), Calculateur (profil réglable, calcul détaillé), S’entraîner (cas tiré au hasard, vérification et correction), Bernard et Joana, La ration de Bernard (document dédié, voir [bernard-joana.md](bernard-joana.md)). Trois fiches bristol (`fiches/formules.js`). Mémo A4 imprimé (`memos/formules.js`), comme les autres cours : bouton « Fiche de révision » et Cmd + P.
 
 | Formule | Cours d’origine | Statut |
 |---|---|---|

@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/fiches.css?v=20261209b">
+<link rel="stylesheet" href="../assets/css/fiches.css?v=20261218e">
 </head>
 <body>
 
@@ -143,13 +143,40 @@
   <h2 class="sec">La fiche bristol des formules</h2>
   <a class="course card fx-bz" href="../fiches-bristol.html#formules">
     <span class="bz-thumb" aria-hidden="true"><i>Formules</i><b></b><b></b><b class="s"></b><b></b></span>
-    <div><h3 data-nohide>Deux fiches A5 à imprimer</h3><p>Les formules au recto, la carte en accolades au verso pour les réciter de mémoire. Au même format que les fiches bristol des cours.</p><span class="go">Voir et imprimer →</span></div>
+    <div><h3 data-nohide>Trois fiches A5 à imprimer</h3><p>Les formules au recto, la carte en accolades au verso pour les réciter de mémoire. Au même format que les fiches bristol des cours.</p><span class="go">Voir et imprimer →</span></div>
   </a>
+</section>
+
+<section id="bernard-joana" data-name="Bernard et Joana" hidden>
+  <p class="lead">Deux cas corrigés en <b>kilojoules</b> : chaque macronutriment se calcule en <b>part de l’AET</b>, puis se convertit en grammes.</p>
+  <div id="bj-qui"></div>
+  <div class="card tint ink" data-nohide><span class="tag">Profil</span><p id="bj-profil"></p></div>
+  <div class="fx-list" id="bj-out"></div>
+  <div class="note"><span>Ici, AET = DEJ : la personne mange autant d’énergie qu’elle en dépense. Le document reste en kJ (17 pour les protéines et les glucides, 38 pour les lipides). L’onglet Pas à pas passe par les kcal et trouve les glucides par différence : les deux méthodes existent dans les cours.</span></div>
+</section>
+
+<section id="ration-bernard" data-name="La ration de Bernard" hidden>
+  <p class="lead">Du besoin à l’assiette : une <b>ration</b> qui tombe dans les repères, puis sa <b>répartition</b> en trois repas et deux menus.</p>
+  <h2 class="sec">La ration du jour <small>changez une quantité, tout se recalcule</small></h2>
+  <div class="tbl"><table id="rb-table">
+    <thead><tr><th>Aliment</th><th>Quantité (g)</th><th>Protéines (g)</th><th>Lipides (g)</th><th>Glucides (g)</th></tr></thead>
+    <tbody></tbody><tfoot></tfoot>
+  </table></div>
+  <div><button type="button" class="chip ink" id="rb-reset">Reprendre la ration du cours</button></div>
+  <h2 class="sec">Dans les repères ?</h2>
+  <div class="fx-list" id="rb-bilan"></div>
+  <h2 class="sec">Répartir dans la journée</h2>
+  <div id="rb-repas"></div>
+  <div class="g2">
+    <div class="card"><span class="tag" id="rb-part-t"></span><div class="big" id="rb-part"></div><p id="rb-part-txt"></p><ul id="rb-liste" data-nohide></ul></div>
+    <div class="card" data-nohide><span class="tag">Deux menus pour ce repas</span><h3>Menu 1</h3><p id="rb-m1"></p><h3>Menu 2</h3><p id="rb-m2"></p></div>
+  </div>
+  <div class="note"><span>Le document donne les grammes de chaque repas. La part d’énergie du repas est calculée ici à partir de ses tableaux. Il prévoit 35 à 40 % au dîner, contre 30 à 35 % dans le cours Plans et menus, et aucune collation.</span></div>
 </section>
 </main>
 
-<script src="../assets/js/fiches.js?v=20261209b"></script>
-<script src="formules.js?v=20261209b"></script>
-<script src="../memos/formules.js?v=20261209b"></script>
+<script src="../assets/js/fiches.js?v=20261218e"></script>
+<script src="formules.js?v=20261218e"></script>
+<script src="../memos/formules.js?v=20261218e"></script>
 </body>
 </html>

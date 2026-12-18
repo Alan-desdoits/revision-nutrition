@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dossier de révision · Révisions nutrition</title>
+<meta name="description" content="Dossier de révision A4 à imprimer : tous les cours réunis, avec sommaire.">
+<meta name="theme-color" content="#233a66">
+<link rel="icon" href="assets/icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icone-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/fiches.css?v=20261218e">
+</head>
+<body class="has-memo">
+
+<header class="top">
+  <div class="wrap">
+    <a class="back" href="index.html">← Tous les cours</a>
+    <div class="top-in">
+      <div>
+        <span class="eyebrow">À imprimer · A4</span>
+        <h1 style="--hl:var(--stabilo)">Dossier de <em>révision</em></h1>
+        <p class="sub">Tous les cours réunis en un seul document, avec une couverture et un sommaire.</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap dos-main" id="main">
+  <h2 class="sec" style="margin-top:0">Quelle version ?</h2>
+  <div id="dos-seg"></div>
+  <p id="dos-aide"></p>
+  <h2 class="sec">Quels cours ? <small>Décochez ce que vous ne voulez pas imprimer</small></h2>
+  <div class="dos-act"><button type="button" class="chip ink" data-tout="1">Tout cocher</button><button type="button" class="chip ink" data-tout="0">Tout décocher</button></div>
+  <div class="dos-choix" id="dos-choix"></div>
+  <div class="dos-go"><button type="button" class="bz-print" id="dos-print" disabled>Imprimer ou enregistrer en PDF</button><span id="dos-n" aria-live="polite">Chargement…</span></div>
+  <p class="note"><span>Pour un PDF, choisissez « Enregistrer au format PDF » dans la fenêtre d’impression. Pour économiser du papier, choisissez le recto-verso, bord long.</span></p>
+  <h2 class="sec">Aperçu</h2>
+</main>
+
+<div class="memo dossier" id="dossier"></div>
+
+<script src="assets/js/cours.js?v=20261218e"></script>
+<script src="assets/js/fiches.js?v=20261218e"></script>
+<script src="assets/js/dossier.js?v=20261218e"></script>
+</body>
+</html>

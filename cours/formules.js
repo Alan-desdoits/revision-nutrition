@@ -1,8 +1,9 @@
 /* ==========================================================================
-   Formules du cas client : page transversale, sans document source propre.
+   Formules du cas client : page transversale.
    Formules et repères repris des cours Déterminants et besoins (Black et al., DEJ,
    macronutriments, ration), Plans et menus (répartition des repas), Hors périmètre (IMC),
    Publics spécifiques (eau du nourrisson).
+   Onglets Bernard et Joana, La ration de Bernard : document « Exemple Calcul de besoins nutritionnels ».
    Un seul calcul (compute) sert au calculateur et à la correction des cas à résoudre.
    ========================================================================== */
 (function () {
@@ -125,4 +126,78 @@
   });
   $("#fx-autre").addEventListener("click", nouveau);
   nouveau();
+
+  /* ---------------- Cas corrigés : Bernard et Joana (document « Exemple Calcul de besoins nutritionnels ») ----------------
+     Calcul en kJ, comme le document : MB arrondi à 0,01 MJ, puis AET = DEJ. */
+  const QUI = {
+    bernard: { nom: "Bernard", k: 1.083, age: 42, poids: 78, taille: 1.85, nap: 1.4, profil: "Bernard, 42 ans, 1,85 m, 78 kg. Comptable, sans activité physique." },
+    joana: { nom: "Joana", k: 0.963, age: 25, poids: 56, taille: 1.68, nap: 1.5, profil: "Joana, 25 ans, 1,68 m, 56 kg. Étudiante, fait du sport 2 à 3 fois par semaine." },
+  };
+  const REP = { pro: [10, 20, 17], lip: [35, 40, 38], glu: [40, 55, 17] }; // % de l'AET min, max, kJ par gramme
+  const dejKJ = c => Math.round(Math.round(c.k * Math.pow(c.poids, .48) * Math.pow(c.taille, .5) * Math.pow(c.age, -.13) * 100) * c.nap * 10);
+  const bornes = (dej, m) => REP[m].slice(0, 2).map(p => dej * p / 100 / REP[m][2]);
+  const entre = ([a, b]) => `${f1(a)} à ${f1(b)} g`;
+  function cas2(id) {
+    const c = QUI[id], dej = dejKJ(c), mb = dej / c.nap / 1000;
+    const macro = (m, t, plus) => { const [a, b, kj] = REP[m], g = bornes(dej, m);
+      return { cls: m, t, f: `${a} à ${b} % de l’AET, puis ÷ ${kj} kJ/g`, calc: `${f1(dej * a / 100)} à ${f1(dej * b / 100)} kJ, ÷ ${kj} = ${entre(g)}${plus || ""}`, res: entre(g) }; };
+    $("#bj-profil").textContent = c.profil;
+    $("#bj-out").innerHTML = [
+      { cls: "ink", t: "Métabolisme de base (Black et al.)", f: `MB (MJ) = ${fmt(c.k, 3)} × poids<sup>0,48</sup> × taille<sup>0,50</sup> × âge<sup>−0,13</sup>`,
+        calc: `${fmt(c.k, 3)} × ${c.poids}<sup>0,48</sup> × ${fmt(c.taille, 2)}<sup>0,50</sup> × ${c.age}<sup>−0,13</sup> = ${fmt(mb, 2)} MJ`, res: `${r(mb * 1000)} kJ` },
+      { cls: "ink", t: "Dépense journalière", f: "DEJ = MB × NAP", calc: `${fmt(mb, 2)} × ${fmt(c.nap, 1)} = ${fmt(dej / 1000, 3)} MJ`, res: `${r(dej)} kJ` },
+      macro("pro", "Protéines", `<br>Au poids : 0,83 g/kg/j × ${c.poids} = ${f1(.83 * c.poids)} g`),
+      macro("lip", "Lipides"),
+      macro("glu", "Glucides", `<br>Dont produits sucrés, 10 % : ${f1(dej * .1)} kJ, soit ${f1(dej * .1 / 17)} g`),
+    ].map(stepHTML).join("");
+  }
+  seg($("#bj-qui"), Object.entries(QUI).map(([id, c]) => ({ id, label: c.nom, cls: "ink" })), "bernard", cas2);
+  cas2("bernard");
+
+  /* ---------------- La ration de Bernard : un seul état (quantités + repas affiché) ---------------- */
+  // [aliment, quantité, protéines, lipides, glucides, petit-déjeuner, déjeuner, dîner] (g, tableaux du document)
+  const RATION = [
+    ["Lait ½ écrémé", 250, 8, 4, 11.5, 125, 125, 0], ["Fromage", 40, 8, 8.8, 0, 0, 0, 40], ["VPO", 200, 36, 20, 0, 0, 150, 50],
+    ["Pain", 125, 10, 1.25, 70, 80, 20, 25], ["Produits céréaliers", 120, 12, 0, 90, 20, 40, 60], ["Légumes", 450, 4.5, 0, 22.5, 0, 200, 250],
+    ["Fruits", 300, 0, 0, 36, 75, 150, 75], ["Beurre", 25, 0, 20.5, 0, 10, 10, 5], ["Huile", 50, 0, 50, 0, 10, 15, 25], ["Produits sucrés", 60, 0, 0, 60, 20, 20, 20],
+  ];
+  const MOMENTS = [
+    { id: "0", label: "Petit-déjeuner", rep: [20, 25], menus: ["1 yaourt, muesli, pain et beurre, 1 kiwi, 1 thé ou 1 café", "Riz au lait, pain grillé avec beurre de cacahuète, ½ banane, 1 thé ou 1 café"] },
+    { id: "1", label: "Déjeuner", rep: [35, 40], menus: ["Poulet aux champignons à la crème, pâtes, pain, 1 pomme, 1 yaourt aux fruits", "Poisson en papillote, gratin de légumes et quinoa, 1 poire, pain, 1 panna cotta"] },
+    { id: "2", label: "Dîner", rep: [35, 40], menus: ["Chakchouka (tomate, oignon, œuf, feta), riz, pain, 1 clémentine, 2 carrés de chocolat", "Salade composée (mozzarella, jambon sec, croûtons de pain, boulgour, légumes crus, assaisonnement), 3 prunes, 2 carrés de chocolat"] },
+  ];
+  const ra = { q: RATION.map(a => a[1]), m: 0 };
+  const kj = (p, l, g) => p * 17 + l * 38 + g * 17;
+  const DEJ_B = dejKJ(QUI.bernard);
+  $("#rb-table tbody").innerHTML = RATION.map((a, i) => `<tr><th scope="row">${a[0]}</th><td><span class="fx-field" data-nohide><input type="number" min="0" max="1000" step="5" data-i="${i}" aria-label="${a[0]}, quantité en grammes"></span></td><td class="n"></td><td class="n"></td><td class="n"></td></tr>`).join("");
+  function ration() {
+    const t = [0, 0, 0];
+    $$("#rb-table tbody tr").forEach((tr, i) => [2, 3, 4].forEach((c, j) => {
+      const v = RATION[i][c] * ra.q[i] / RATION[i][1]; t[j] += v;
+      tr.children[c].textContent = RATION[i][c] ? fmt(v, 2) : "–";
+    }));
+    const E = kj(...t), part = [t[0] * 17, t[1] * 38, t[2] * 17];
+    const ligne = (n, l, u) => `<tr><th scope="row">${n}</th><td class="n">${l[0]}</td>${l.slice(1).map(v => `<td class="n">${v}</td>`).join("")}</tr>`;
+    $("#rb-table tfoot").innerHTML = ligne("Total (g)", [ra.q.reduce((a, b) => a + b, 0), ...t].map(v => fmt(v, 2)))
+      + ligne("Total (kJ)", [E, ...part].map(f1)) + ligne("% de l’AET", [100, ...part.map(p => E ? p / E * 100 : 0)].map(v => fmt(v, 2) + " %")) + ligne("Total (kcal)", [E, ...part].map(v => f1(v / 4.18)));
+    const etat = (ok, bas) => ok ? "dans le repère" : bas ? "sous le repère" : "au-dessus du repère";
+    $("#rb-bilan").innerHTML = [["pro", "Protéines"], ["lip", "Lipides"], ["glu", "Glucides"]].map(([m, n], j) => {
+      const b = bornes(DEJ_B, m), v = Math.round(t[j] * 10) / 10, ok = v >= Math.round(b[0] * 10) / 10 && v <= Math.round(b[1] * 10) / 10;
+      return stepHTML({ cls: m, t: n, res: f1(v) + " g", f: `Repère de Bernard : ${entre(b)}`, calc: `${f1(v)} g : ${etat(ok, v < b[0])}` });
+    }).join("") + stepHTML({ cls: "ink", t: "Énergie", res: r(E) + " kJ", f: `Besoin de Bernard : ${r(DEJ_B)} kJ`, calc: `kJ ÷ 4,18 = ${f1(E / 4.18)} kcal. La ration couvre ${f1(E / DEJ_B * 100)} % du besoin.` });
+    const M = MOMENTS[ra.m], col = 5 + ra.m;
+    const part1 = k => RATION.reduce((s, a, i) => s + kj(a[2], a[3], a[4]) * ra.q[i] / a[1] * a[k] / a[1], 0);
+    const em = part1(col);
+    $("#rb-part-t").textContent = M.label;
+    $("#rb-part").innerHTML = `${f1(E ? em / E * 100 : 0)} <small>% de la ration</small>`;
+    $("#rb-part-txt").textContent = `Repère du document : ${M.rep[0]} à ${M.rep[1]} % de l’AET. Ce repas apporte ${r(em)} kJ.`;
+    $("#rb-liste").innerHTML = RATION.map((a, i) => a[col] ? `<li>${a[0]} : ${fmt(a[col] * ra.q[i] / a[1])} g</li>` : "").join("");
+    $("#rb-m1").textContent = M.menus[0]; $("#rb-m2").textContent = M.menus[1];
+  }
+  const champs = $$("#rb-table input");
+  const remplir = () => champs.forEach((el, i) => { el.value = ra.q[i]; });
+  champs.forEach((el, i) => el.addEventListener("input", () => { ra.q[i] = Math.max(0, +el.value || 0); ration(); }));
+  $("#rb-reset").addEventListener("click", () => { ra.q = RATION.map(a => a[1]); remplir(); ration(); });
+  seg($("#rb-repas"), MOMENTS.map(m => ({ id: m.id, label: m.label, cls: "ink" })), "0", v => { ra.m = +v; ration(); });
+  remplir(); ration();
 })();

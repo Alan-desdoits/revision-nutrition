@@ -595,6 +595,70 @@ body.memo-open .memo{display:block;background:var(--card);max-width:210mm;margin
   .memo-f{position:fixed;bottom:-9mm;left:0;right:0;margin:0}
 }
 
+/* ---------- Dossier de révision (dossier.html) : tous les cours en un document A4 ---------- */
+.dos-main{display:flex;flex-direction:column;gap:14px;padding-block:8px 18px}
+.dos-act,.dos-go{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.dos-go button:disabled{opacity:.4;cursor:default}
+.dos-choix{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
+.dos-choix fieldset{margin:0;min-width:0;gap:0}
+.dos-choix label{display:flex;align-items:center;gap:10px;min-height:40px;cursor:pointer}
+.dos-choix .dos-t{border-bottom:1px solid var(--line)}
+.dos-choix input{width:20px;height:20px;flex:none;accent-color:var(--ink)}
+.dossier{display:block;background:var(--card);max-width:210mm;margin:0 auto 60px;padding:14mm;box-shadow:0 1px 2px rgba(28,33,48,.08),0 8px 24px rgba(28,33,48,.1)}
+/* Couverture : étiquette de cahier sur fond doux, sommaire dessous */
+.dos-couv{background:var(--lip-s);padding:16mm 14mm 10mm}
+.dos-etq{background:#fff;border:1.6pt solid var(--lip);padding:13mm 10mm;text-align:center;margin-bottom:13mm}
+.memo .dos-etq h1{font-size:34pt;margin:0}
+.dos-som{display:grid;grid-template-columns:1fr 1fr;gap:0 10mm}
+.dos-som section{margin-bottom:12px}
+.memo .dos-som h2{font-size:11.5pt;margin:0 0 3px;color:var(--c)}
+.dos-som ol{list-style:none;margin:0;padding:0}
+.dos-som li{display:flex;gap:8px;align-items:baseline;border-bottom:.6px solid var(--line2);padding:2.5px 0}
+.dos-som li span{font-family:var(--f-m);font-size:7.5pt;color:var(--muted);min-width:16px}
+.dos-som li a{color:inherit;text-decoration:none;flex:1}
+.dos-som li a:hover{text-decoration:underline}
+.dos-cours{margin-top:18mm}
+.dos-cours > .memo-tab:first-child{margin-top:0}
+.dos-tete{break-inside:avoid}
+/* Pages de cours : cahier à marge, nom de la notion à gauche du trait, contenu à droite */
+.dossier{--marge:39mm;--ecart:5mm}
+.dossier .memo-h{align-items:baseline;border-bottom:1.2pt solid var(--m);padding-bottom:3mm;margin:0}
+.dossier .memo-h span{color:var(--muted);font-size:8.5pt;text-align:right;flex:none}
+.dossier .memo-tab{margin:0}
+.dossier .memo-tab h2{display:block;color:var(--c);font-size:15pt;margin:0;padding:4mm 0 2mm calc(var(--ecart) - 1.2pt);margin-left:var(--marge);border-left:1.2pt solid var(--m)}
+.dos-som section h2{border:0}
+.dossier .memo-box{position:relative;display:grid;grid-template-columns:calc(var(--marge) - var(--ecart)) minmax(0,1fr);column-gap:calc(2 * var(--ecart));border:0;border-radius:0;margin:0;padding:0 0 3.6mm}
+.dossier .memo-box::before{content:"";position:absolute;left:var(--marge);top:0;bottom:0;border-left:1.2pt solid var(--m)}
+.dossier .memo-box > *{grid-column:2}
+.dossier .memo-box > h3{grid-column:1;grid-row:1 / span 12;text-align:right;color:var(--fg);font-size:10pt;line-height:1.2;text-wrap:balance;overflow-wrap:break-word;hyphens:auto}
+.dossier .memo-kv dt{color:var(--fg)}
+.dossier .memo-tb th{font-family:var(--f-b);font-size:7.8pt;font-weight:700;letter-spacing:0;text-transform:none;color:var(--c);border-bottom-color:var(--c)}
+.dossier .memo-ret{background:none;padding:0;color:var(--c);font-weight:700}
+.dossier .memo-ret span{display:inline;font:inherit;letter-spacing:0;text-transform:none}
+.dossier .memo-ret span::after{content:" : "}
+@media (max-width:600px){
+  .dossier{padding:20px 16px;font-size:10.5pt;box-shadow:none}
+  .dos-couv{padding:18px 14px}
+  .dos-etq{padding:22px 10px;margin-bottom:20px}
+  .memo .dos-etq h1{font-size:24pt}
+  .dossier .memo-h{flex-wrap:wrap}
+  .dossier .memo-h span{text-align:left}
+  .dossier .memo-tab h2{margin-left:0;padding-left:0;border:0}
+  .dossier .memo-box{grid-template-columns:minmax(0,1fr);padding-left:12px}
+  .dossier .memo-box::before{left:0}
+  .dossier .memo-box > *,.dossier .memo-box > h3{grid-column:1;grid-row:auto;text-align:left}
+  .dos-som{grid-template-columns:minmax(0,1fr)}
+  .dos-som li{min-height:36px;align-items:center}
+}
+@media print{
+  .dos-cours{break-before:page;margin:0}
+  .dos-som{grid-template-columns:1fr 1fr}
+  body.has-memo .dossier{padding-right:2px}
+  .dos-couv{break-after:page;height:246mm;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .dossier.court .dos-cours{break-before:auto;margin:0 0 9mm}
+  .dossier.court .memo-h{break-after:avoid;break-inside:avoid}
+}
+
 /* ---------- Formules du cas client (cours/formules) ---------- */
 .fx-list{display:grid;gap:10px}
 .fx-step{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--m);border-radius:14px;padding:12px 16px;display:grid;gap:4px;min-width:0}

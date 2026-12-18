@@ -40,4 +40,23 @@ Bristol.cours("formules", [
       ["Nourrisson", ["150 mL/kg/j"]],
     ] },
   },
+  {
+    onglet: "Bernard et Joana", titre: "Deux cas corrigés en kJ",
+    notes: [
+      [
+        { h: "Bernard", p: ["42 ans, 1,85 m, 78 kg, comptable : NAP 1,4.", "MB 7,33 MJ, DEJ <b>10 262 kJ</b>.", "P <b>60,4 à 120,7 g</b> · L <b>94,5 à 108 g</b> · G <b>241,5 à 332 g</b>."] },
+        { h: "Joana", p: ["25 ans, 1,68 m, 56 kg, sport 2 à 3 fois par semaine : NAP 1,5.", "MB 5,67 MJ, DEJ <b>8 505 kJ</b>.", "P <b>50 à 100,1 g</b> · L <b>78,3 à 89,5 g</b> · G <b>200,1 à 275,2 g</b>."] },
+      ],
+      [
+        { h: "La méthode", p: ["AET × % ÷ kJ/g : protéines 10 à 20 % ÷ 17, lipides 35 à 40 % ÷ 38, glucides 40 à 55 % ÷ 17.", "Produits sucrés : 10 % de l’AET."] },
+        { h: "La ration de Bernard", p: ["P 78,5 g · L 104,55 g · G 290 g : <b>10 237 kJ</b>, soit 2 449 kcal.", "13 % · 38,8 % · 48,2 % de l’AET."] },
+      ],
+    ],
+    carte: { centre: "Cas en kJ", branches: [
+      ["Énergie", ["AET = DEJ = MB × NAP", "Bernard 10 262 kJ", "Joana 8 505 kJ"]],
+      ["Protéines", ["10 à 20 % ÷ 17", "ou 0,83 g/kg"]],
+      ["Lipides", ["35 à 40 % ÷ 38"]],
+      ["Glucides", ["40 à 55 % ÷ 17", "Dont 10 % sucrés"]],
+    ] },
+  },
 ]);

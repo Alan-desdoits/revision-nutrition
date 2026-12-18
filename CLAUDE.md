@@ -9,9 +9,11 @@ index.html                 Accueil en deux espaces (onglets) : « Cours interact
 manifest.webmanifest       Installation sur l'écran d'accueil (nom, couleurs, icônes)
 cours/<slug>.html          Une page par cours (structure + textes fixes)
 cours/<slug>.js            Données et rendus dynamiques du cours
-cours/formules.html        Page transversale « Formules du cas client » (groupe Mémo) : pas à pas, calculateur, cas à résoudre ; formules reprises des cours, pas de document source ; mémo A4 dans memos/formules.js
+cours/formules.html        Page transversale « Formules du cas client » (groupe Mémo) : pas à pas, calculateur, cas à résoudre, cas corrigés de Bernard et Joana ; formules reprises des cours ; mémo A4 dans memos/formules.js
 assets/css/fiches.css      Toute la DA : tokens, composants, responsive
 fiches-bristol.html        Fiches bristol A5 d'un cours (#slug) ; charge aussi le mémo du cours : Cmd+P et « Fiche de révision détaillée » sortent le mémo A4, « Imprimer les fiches bristol » sort les fiches A5 ; sans ancre, renvoie vers index.html#fiches
+dossier.html               Dossier de révision A4 : tous les cours réunis (mémos, ou notes des fiches bristol en version essentielle), cours au choix, couverture et sommaire ; moteur assets/js/dossier.js, rien à y ajouter pour un nouveau cours
+dossiers-pdf/              Le dossier déjà exporté en PDF (détaillé, essentiel) ; photo à un instant donné, à refaire quand un cours change
 fiches/<slug>.js           Fiches bristol d'un cours : une par onglet (notes au recto, carte en accolades au verso)
 fiches/index.js            Liste des cours dont les fiches bristol sont écrites
 assets/js/bristol.js       Moteur des fiches bristol (rendu, ajustement du texte, impression)
@@ -25,7 +27,7 @@ suivi/                     Suivi d'intégration (un fichier par document + table
 .claude/launch.json        Serveur local : python3 .claude/serveur.py (port 8123, sans cache navigateur)
 ```
 
-Les liens vers les CSS et JS portent un numéro de version (`fiches.css?v=20261209b`) : après toute modification d'un CSS ou d'un JS, changer ce numéro dans `index.html` et toutes les pages de `cours/`, sinon un navigateur peut garder l'ancienne version et afficher des blocs vides.
+Les liens vers les CSS et JS portent un numéro de version (`fiches.css?v=20261218e`) : après toute modification d'un CSS ou d'un JS, changer ce numéro dans `index.html`, `dossier.html`, `fiches-bristol.html` et toutes les pages de `cours/`, sinon un navigateur peut garder l'ancienne version et afficher des blocs vides.
 
 Chaque page de cours reprend le même `<head>` (icônes, polices, `fiches.css`), le même en-tête et la même barre d'onglets que `cours/macronutriments.html`. Copier ce gabarit pour un nouveau cours.
 
@@ -59,6 +61,7 @@ Un document n'est déplacé dans `finis/` que lorsque sa page existe et que son 
 - **Thème clair uniquement.** Fond `--bg` gris très légèrement chaud, cartes blanches, encre `--fg`.
 - **Typographies** (Google Fonts) : Bricolage Grotesque pour les titres et les gros chiffres, Atkinson Hyperlegible pour le texte, IBM Plex Mono pour les petites étiquettes en capitales.
 - **Une couleur par famille**, utilisée partout de la même façon. Nutriments : `.glu` (glucides, féculents) `.pro` (protéines, VPO) `.lip` (lipides, matières grasses) `.eau` `.vit` `.min`. Aliments : `.fl` (fruits et légumes) `.sug` (produits sucrés) `.lai` (produits laitiers). Méthode et états : `.ink` (repères, méthode), `.good-f` / `.bad-f` (bon réflexe / vigilance). Chaque classe fournit `--c` (texte), `--s` (fond doux), `--m` (ton moyen pour barres et surlignage). Ne jamais écrire une couleur en dur dans une page : passer par les tokens de `fiches.css` (seules exceptions : les couleurs officielles du Nutri-Score, en tokens `--ns-a` à `--ns-e`, et l'icône).
+- **Dossier de révision** (validé) : « cahier à marge ». Nom de la notion à gauche du trait, contenu à droite, sans cadres ; une couleur par thème (`COULEURS` dans `dossier.js`) ; couverture en étiquette de cahier avec seulement « Dossier de révision », sommaire dessous.
 - **Icône** : une assiette en quatre parts (glucides, protéines, lipides, eau) autour d'une feuille, sur le bleu encre. Chaque page la référence (`icone.svg` + `icone-180.png`).
 - Surlignage façon stabilo (`linear-gradient` sur le bas du texte) pour les mots importants des phrases d'accroche (`.lead b`, `h1 em`).
 - États sémantiques séparés de la couleur des nutriments : `--good` / `--bad` (excès, carences, avant/après) et `--ink` pour les notes.
