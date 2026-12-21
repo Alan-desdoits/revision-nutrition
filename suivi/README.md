@@ -45,6 +45,7 @@ Mis à jour à chaque passe d'intégration. Un document passe dans `documents/fi
 | Évaluation et suivi des formations.docx | [evaluer-formation](../cours/evaluer-formation.html) | Intégré | Complète (texte et images) | [evaluer-formation.md](evaluer-formation.md) | 2026-12-09 |
 | Relation client et satisfaction.docx | [relation-client](../cours/relation-client.html) | Intégré | Complète (texte et images) | [relation-client.md](relation-client.md) | 2026-12-09 |
 | Exemple Calcul de besoins nutritionnels de Bernard et Joana.docx | [formules](../cours/formules.html) | Intégré | Complète (texte, aucune image) | [bernard-joana.md](bernard-joana.md) | 2026-12-18 |
+| Allergies et intolérances alimentaires.docx | [allergies](../cours/allergies.html) | Intégré | Complète (texte et images) | [allergies.md](allergies.md) | 2026-12-19 |
 | Micronutriments - fiches visuelles (ancienne version).html | (remplacée par la page Micronutriments) | Archivé | Ancienne page, conservée pour mémoire | – | 2026-10-15 |
 
 ## Écarts entre les cours
@@ -90,7 +91,9 @@ Les cours ne donnent pas toujours les mêmes chiffres. Chaque page garde **les c
 | Végétaux aux protéines complètes | quinoa seul · soja et quinoa · soja, quinoa et amarante | Alimentation du sportif · Régimes spécifiques · Macronutriments |
 | Énergie du dîner | 35 à 40 % · 30 à 35 % | Cas Bernard et Joana, Composition des repas · Plans et menus |
 | Protéines de l'adulte (cas pratique) | 0,83 g/kg/j · 0,8 à 1,2 g/kg/j | Cas Bernard et Joana · Déterminants, Macronutriments |
-| Avoine et gluten | à exclure · contient « parfois » du gluten | Alimentation du sportif · Régimes spécifiques |
+| Avoine et gluten | à exclure · contient « parfois » du gluten · dans la liste des 14 allergènes, mais absente des céréales à exclure pour la maladie cœliaque | Alimentation du sportif · Régimes spécifiques · Allergies et intolérances |
+| Allergie : rôle du professionnel | ne pas engager d’accompagnement, orienter · suivi annuel avec un allergologue et un nutritionniste, qui assure les substitutions après le diagnostic | Hors périmètre · Allergies et intolérances |
+| Diagnostic de la maladie cœliaque | anticorps, bilan des anémies, ostéodensitométrie · anticorps puis biopsie de l’intestin grêle | Régimes spécifiques · Allergies et intolérances |
 
 ## Légende des statuts
 
@@ -121,6 +124,7 @@ Page `fiches-bristol.html` : une fiche A5 par onglet de cours, notes au recto, c
 |---|---|---|---|
 | Les 26 premiers cours | 162 (une par onglet, `fiches/<slug>.js`) | Écrites et vérifiées : chaque onglet du cours a sa fiche, tout tient sur la face A5 | 2026-11-18 |
 | 14 cours ajoutés | 85 (une par onglet) | Écrites et vérifiées | 2026-12-09 |
+| Allergies et intolérances | 9 (une par onglet) | Écrites et vérifiées | 2026-12-19 |
 
 Les fiches reprennent l’essentiel de chaque onglet : ce ne sont pas des copies intégrales du cours. Les écarts déjà notés (entre cours ou dans un document) sont repris tels que la page les affiche, par exemple les lipides à 35 à 40 % de l’AET dans Déterminants, Plans et menus, Références collectives, contre 30 à 35 % dans Macronutriments.
 
@@ -132,5 +136,6 @@ Les fiches reprennent l’essentiel de chaque onglet : ce ne sont pas des copies
 |---|---|---|
 | Les 26 premiers cours | Rédigés, un mémo par cours, tous les onglets ; de 1,5 à 7,5 pages A4 selon le cours | 2026-11-20 |
 | 14 cours ajoutés | Rédigés, un mémo par cours, tous les onglets | 2026-12-09 |
+| Allergies et intolérances | Rédigé, tous les onglets | 2026-12-19 |
 
 Les mémos reprennent les chiffres de chaque page, y compris les écarts déjà notés ci-dessus (ex. répartition des repas entre Composition des repas et Plans et menus, lipides de l’AET) et les coquilles signalées dans les suivis (ex. « E20 », sans doute E202, dans Conservation).

@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Allergies et intolérances alimentaires · Révisions nutrition</title>
+<meta name="description" content="Fiches visuelles du cours Allergies et intolérances alimentaires.">
+<link rel="icon" href="../assets/icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/icone-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/fiches.css?v=20261219a">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="back" href="../index.html">← Tous les cours</a>
+    <div class="top-in">
+      <div>
+        <span class="eyebrow">Fiches visuelles · Accompagner une personne</span>
+        <h1 style="--hl:var(--bad-s)">Allergies et <em>intolérances</em> alimentaires</h1>
+        <p class="sub">Deux mécanismes différents, des signes parfois semblables : reconnaître, orienter, adapter l’alimentation et prévenir.</p>
+      </div>
+      <div class="legend"><span class="bad-f">Allergie</span><span class="glu">Intolérance</span><span class="ink">Repères</span><span class="good-f">Bon réflexe</span></div>
+    </div>
+  </div>
+</header>
+
+<nav class="fnav" aria-label="Fiches du cours">
+  <div class="wrap">
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <label class="quiz-toggle"><input type="checkbox" class="switch" id="quiz"><span>Cacher <span class="long">les chiffres</span></span></label>
+  </div>
+  <div class="quiz-banner" id="quiz-banner" hidden>Mode révision : touchez une case grise ou un graphique flou pour le révéler.</div>
+</nav>
+
+<main class="fiche wrap" id="main">
+
+<section id="distinguer" data-name="Distinguer">
+  <p class="lead">L’allergie est une erreur du <b>système immunitaire</b>. L’intolérance est une difficulté à <b>digérer</b> ou à métaboliser.</p>
+  <div class="g2">
+    <div class="card bad"><span class="tag">Allergie alimentaire</span><h3>Le corps se défend à tort</h3><p>Réaction inappropriée et excessive du système immunitaire à un aliment, ou à l’une de ses protéines, inoffensif pour la majorité des gens. L’aliment n’est pas toxique : le corps a <b>perdu sa tolérance immunitaire</b>, sa capacité à reconnaître l’aliment comme étranger mais non dangereux.</p></div>
+    <div class="card tint glu"><span class="tag">Intolérance alimentaire</span><h3>Le corps digère mal</h3><p>Pas de réaction immunitaire. L’organisme n’arrive pas à digérer ou à métaboliser correctement un composant : <b>déficit enzymatique</b>, <b>réaction pharmacologique</b> ou <b>sensibilité chimique</b> aux additifs.</p></div>
+  </div>
+
+  <p>Dans la majorité des cas, ces troubles donnent un inconfort digestif ou une réaction modérée. Mais chez les personnes les plus sensibles, une trace d’arachide, de fruit à coque ou de crustacé peut demander une prise en charge médicale urgente.</p>
+
+  <h2 class="sec">Côte à côte</h2>
+  <div class="tbl ink"><table><thead><tr><th>Repère</th><th>Allergie</th><th>Intolérance</th></tr></thead><tbody>
+    <tr><th>Système immunitaire</th><td>Impliqué</td><td>Non impliqué</td></tr>
+    <tr><th>Dose</th><td>Une trace peut suffire</td><td>Réaction proportionnelle à la dose</td></tr>
+    <tr><th>Délai</th><td>Minutes ou heures en général ; heures ou jours pour les formes retardées</td><td>Souvent plusieurs heures</td></tr>
+    <tr><th>Danger</th><td>Choc anaphylactique possible, pronostic vital engagé</td><td>En général pas de danger vital ; confort digestif et qualité de vie altérés</td></tr>
+    <tr><th>Diagnostic</th><td>Interrogatoire, prick-tests, IgE, provocation orale</td><td>Interrogatoire, éviction puis réintroduction, parfois tests fonctionnels</td></tr>
+    <tr><th>Alimentation</th><td>Éviction stricte</td><td>Seuil de tolérance à trouver (sauf maladie cœliaque : éviction stricte)</td></tr>
+  </tbody></table></div>
+
+  <h2 class="sec">L’effet de la dose <small>Choisissez une quantité</small></h2>
+  <div class="card ink"><div id="dose-seg"></div><div class="g2" id="dose" aria-live="polite"></div></div>
+
+  <h2 class="sec">Allergie ou intolérance ? <small>Exercice</small></h2>
+  <div id="dist-quiz"></div>
+
+  <h2 class="sec">Les confondre a un prix</h2>
+  <div class="g2">
+    <div class="card bad"><h3>Sous-estimer une allergie</h3><p><b>Risque vital</b> si l’aliment est réintroduit sans précaution.</p></div>
+    <div class="card bad"><h3>Surdiagnostiquer une allergie</h3><p>Restrictions inutiles et <b>carences</b>, surtout chez l’enfant.</p></div>
+  </div>
+  <p class="note"><span>Ces troubles relèvent du <b>domaine médical</b>. Le professionnel de la nutrition repère les signes, comprend les mécanismes, adopte une posture appropriée et <b>oriente</b> vers un professionnel de santé si nécessaire.</span></p>
+</section>
+
+<section id="mecanismes" data-name="Mécanismes" hidden>
+  <p class="lead">Une allergie se joue en deux temps : le corps se <b>sensibilise</b> sans bruit, puis il <b>réagit</b> au contact suivant.</p>
+
+  <h2 class="sec">Que se passe-t-il ? <small>Choisissez le moment</small></h2>
+  <div class="card bad-f"><div id="meca-seg"></div><div class="g2" style="align-items:center"><div id="meca-svg"></div><div id="meca" aria-live="polite"></div></div><p class="hint">Schéma simplifié, sans échelle.</p></div>
+  <p>La gravité dépend du degré de sensibilisation, de la quantité ingérée et de l’état immunitaire de la personne.</p>
+
+  <h2 class="sec">Les acteurs <small>Touchez un nom</small></h2>
+  <div id="acteurs"></div>
+
+  <h2 class="sec">Immédiate ou retardée ?</h2>
+  <div class="g2">
+    <div class="card tint bad-f"><span class="tag">IgE médiée</span><h3>Réaction immédiate</h3><p>Les <b>IgE</b> fixées sur les mastocytes reconnaissent l’allergène : libération massive d’histamine.</p></div>
+    <div class="card tint min"><span class="tag">Non IgE médiée</span><h3>Réaction retardée</h3><p>Les <b>lymphocytes T</b> enflamment la muqueuse digestive. Signes <b>plusieurs heures ou jours</b> après, discrets, donc plus difficiles à diagnostiquer. Exemples chez le nourrisson : proctocolite allergique, entéropathie induite par les protéines du lait de vache.</p></div>
+  </div>
+
+  <h2 class="sec">Les réactions croisées <small>Choisissez l’allergie de départ</small></h2>
+  <div class="card min"><div id="crois-seg"></div><div class="result min" id="crois" aria-live="polite"></div><p>Les IgE reconnaissent par erreur une <b>même séquence protéique</b> dans des aliments proches. L’éviction devient plus compliquée à gérer.</p></div>
+
+  <h2 class="sec">Le rôle du microbiote</h2>
+  <p>Le microbiote intestinal est l’ensemble des micro-organismes du tube digestif, surtout du côlon : bactéries en majorité, mais aussi virus, levures et archées. Il vit en symbiose avec nous.</p>
+  <div class="g2">
+    <div class="card good"><h3>Flore diversifiée</h3><p>Elle favorise la <b>tolérance orale</b> : le système immunitaire reconnaît l’aliment comme inoffensif.</p><ul><li>Digestion et fermentation des fibres</li><li>Production de vitamines K, B12, folates</li><li>Protection contre les bactéries pathogènes</li><li>Régulation du système immunitaire</li></ul></div>
+    <div class="card bad"><h3>Flore déséquilibrée (dysbiose)</h3><p>La <b>barrière intestinale</b> s’altère et des allergènes peuvent passer dans le sang.</p><p>Chez le nourrisson, peu de bifidobactéries et de lactobacilles est souvent associé à un risque plus élevé d’allergies.</p></div>
+    <div class="card tint fl"><h3>Bifidobactéries</h3><p>Surtout dans le <b>côlon</b>. Elles digèrent des sucres du lait maternel (oligosaccharides) et produisent des acides organiques qui freinent les pathogènes. Un marqueur de bonne santé intestinale chez le bébé.</p></div>
+    <div class="card tint fl"><h3>Lactobacilles</h3><p>Surtout dans l’<b>intestin grêle</b>. Ils fermentent les sucres, produisent de l’acide lactique, renforcent la barrière intestinale et stimulent le système immunitaire.</p></div>
+  </div>
+</section>
+
+<section id="signes" data-name="Les signes" hidden>
+  <p class="lead">Un seul organe touché : forme <b>localisée</b>. Plusieurs à la fois : forme <b>généralisée</b>.</p>
+
+  <h2 class="sec">Les signes de l’allergie <small>Touchez une zone</small></h2>
+  <div id="sg"></div>
+
+  <h2 class="sec">L’anaphylaxie, forme la plus grave</h2>
+  <div class="card bad"><h3>Brutale, plusieurs organes en même temps</h3><p>Elle survient de <b>quelques minutes à 1 heure</b> après le contact : aliment, médicament, piqûre d’insecte.</p>
+    <ul><li>Urticaire généralisée, visage et gorge qui gonflent</li><li>Difficulté à respirer (laryngospasme, bronchospasme)</li><li>Chute de tension, malaise, voire perte de connaissance</li><li>Parfois nausées, vomissements ou diarrhées</li></ul>
+    <p>Sans prise en charge immédiate (<b>injection d’adrénaline</b>), elle peut évoluer vers un choc anaphylactique, urgence vitale absolue.</p></div>
+  <div class="pills bad-f"><span>Arachide et fruits à coque</span><span>Crustacés et mollusques</span><span>Lait et œuf chez le jeune enfant</span></div>
+  <p>Ce sont les aliments le plus souvent en cause.</p>
+
+  <h2 class="sec">Quelle zone est touchée ? <small>Exercice</small></h2>
+  <div id="sg-quiz"></div>
+
+  <h2 class="sec">Ce qui change la gravité <small>Allergie et intolérance</small></h2>
+  <div class="grid">
+    <div class="card"><h3>La dose</h3><p>Une très petite quantité suffit pour une allergie. L’intolérance dépend de la dose.</p></div>
+    <div class="card"><h3>L’état de santé</h3><p>Fatigue, stress ou infection rendent l’organisme plus réactif.</p></div>
+    <div class="card"><h3>La cuisson</h3><p>La chaleur détruit certaines protéines allergènes, pas toutes.</p></div>
+    <div class="card"><h3>L’effort</h3><p>Dans certains cas, comme l’allergie au blé, il favorise les symptômes.</p></div>
+  </div>
+
+  <h2 class="sec">Sans diagnostic ni prise en charge</h2>
+  <div class="grid">
+    <div class="card bad"><h3>Qualité de vie</h3><p>Peur de manger, isolement social.</p></div>
+    <div class="card bad"><h3>Nutrition</h3><p>Dénutrition ou carences si l’éviction est mal compensée.</p></div>
+    <div class="card bad"><h3>Enfant</h3><p>Retard staturo-pondéral.</p></div>
+    <div class="card bad"><h3>Allergie sévère</h3><p>Risque vital en cas de réexposition accidentelle.</p></div>
+  </div>
+</section>
+
+<section id="allergenes" data-name="Les 14 allergènes" hidden>
+  <p class="lead">Tout aliment peut, en théorie, provoquer une allergie. <b>14 allergènes majeurs</b> causent la plupart des cas et se déclarent obligatoirement dans l’Union européenne.</p>
+  <p>Un allergène alimentaire est une <b>protéine</b>, ou une fraction de protéine. Sur l’étiquette, il apparaît en caractères distinctifs : gras, majuscules ou couleur.</p>
+
+  <h2 class="sec">La liste <small>Touchez un allergène ; les détails viennent du cours</small></h2>
+  <div id="liste14"></div>
+
+  <h2 class="sec">Hors liste : fruits et légumes frais</h2>
+  <div class="card tint fl"><h3>Le syndrome oral croisé</h3><p>Réaction à des végétaux <b>crus</b>, souvent liée à une allergie au pollen. Picotements, démangeaisons, lèvres ou langue gonflées : les signes restent souvent dans la bouche.</p><div class="pills fl"><span>Pomme</span><span>Pêche</span><span>Kiwi</span><span>Cerise</span><span>Poire</span><span>Carotte</span></div><p>La <b>cuisson</b> détruit généralement les protéines responsables : l’aliment cuit est mieux toléré.</p></div>
+
+  <h2 class="sec">Ça passe, ou ça reste ? <small>Exercice</small></h2>
+  <div id="dur-quiz"></div>
+
+  <h2 class="sec">Allergie au blé ou maladie cœliaque ?</h2>
+  <div class="tbl glu"><table><thead><tr><th>Repère</th><th>Allergie au blé</th><th>Maladie cœliaque</th></tr></thead><tbody>
+    <tr><th>Nature</th><td>Allergie</td><td>Maladie auto-immune liée au gluten</td></tr>
+    <tr><th>Réaction</th><td>Immédiate : urticaire, asthme, troubles digestifs</td><td>Retardée et intestinale</td></tr>
+    <tr><th>Particularité</th><td>Anaphylaxie induite par l’effort : blé puis activité physique</td><td>Atrophie des villosités de l’intestin grêle</td></tr>
+  </tbody></table></div>
+</section>
+
+<section id="diagnostic" data-name="Diagnostiquer l’allergie" hidden>
+  <p class="lead">Une suspicion ne suffit pas : le diagnostic est <b>médical</b>. Il cherche l’aliment responsable et le mécanisme en cause.</p>
+
+  <h2 class="sec">Les examens <small>Étape par étape</small></h2>
+  <div id="dg"></div>
+  <p class="note"><span>Un test positif montre une <b>sensibilisation</b>, pas forcément une allergie. Il faut toujours le relier aux symptômes.</span></p>
+
+  <h2 class="sec">Ce que le médecin recherche</h2>
+  <div class="g2">
+    <div class="card tint ink"><h3>L’interrogatoire</h3><ul><li><b>Symptômes</b> : type, intensité, délai, durée</li><li><b>Circonstances</b> : aliment, cuisson, quantité, mélange, effort</li><li><b>Antécédents</b> personnels et familiaux : terrain atopique, eczéma, asthme, rhinite, allergies</li><li><b>Fréquence</b> et caractère reproductible</li><li><b>Contexte</b> : repas à l’extérieur, aliments industriels, mélange d’ingrédients</li></ul></div>
+    <div class="card tint ink"><h3>Le journal alimentaire</h3><p>La personne note tout ce qu’elle mange et ses éventuels symptômes, pendant plusieurs jours ou semaines. L’allergène le plus probable est ensuite testé.</p></div>
+  </div>
+
+  <h2 class="sec">Quel examen ? <small>Exercice</small></h2>
+  <div id="dg-quiz"></div>
+
+  <h2 class="sec">À ne jamais utiliser</h2>
+  <div class="card bad"><h3>Les tests non validés</h3><p>Tests <b>IgG</b>, analyses capillaires, biorésonance : aucune base scientifique. Ils conduisent à des évictions inutiles ou dangereuses.</p></div>
+</section>
+
+<section id="eviction" data-name="Vivre avec une allergie" hidden>
+  <p class="lead">Dès le diagnostic confirmé : <b>éviction stricte</b> de l’aliment, et <b>remplacement</b> des nutriments perdus.</p>
+
+  <h2 class="sec">Que faut-il supprimer ?</h2>
+  <div class="grid">
+    <div class="card bad"><h3>L’aliment pur</h3><p>Lait, arachide, œuf, crustacé…</p></div>
+    <div class="card bad"><h3>Les produits dérivés</h3><p>Transformés, ils peuvent en contenir.</p></div>
+    <div class="card bad"><h3>Les traces</h3><p>Contamination croisée à la fabrication ou en cuisine.</p></div>
+  </div>
+  <div class="card"><h3>Vigilance particulière</h3><ul><li>Plats industriels et préparés, sauces, pâtisseries, charcuteries</li><li>Repas à l’extérieur : cantine, restaurant, amis</li><li>Produits artisanaux non étiquetés</li></ul><p>Exemple : allergique à l’arachide, on évite les cacahuètes, mais aussi chocolats, biscuits ou sauces asiatiques susceptibles d’en contenir des traces.</p></div>
+
+  <h2 class="sec">Remplacer sans carence <small>Choisissez l’éviction</small></h2>
+  <div class="card good-f"><div id="sub-seg"></div><div id="sub" aria-live="polite"></div></div>
+
+  <h2 class="sec">Lire l’étiquette</h2>
+  <div class="g2">
+    <div class="card good"><h3>Apprendre à</h3><ul><li>Repérer les termes cachés</li><li>Se méfier des produits importés : la réglementation peut différer</li><li>Reconnaître les produits de substitution sûrs</li></ul></div>
+    <div class="card tint ink"><h3>« Peut contenir des traces de… »</h3><p>Risque de <b>contamination croisée</b>, même si l’allergène n’est pas un ingrédient volontaire.</p></div>
+  </div>
+  <h2 class="sec">Qui se cache derrière ce nom ? <small>Exercice</small></h2>
+  <div id="cache-quiz"></div>
+
+  <h2 class="sec">Être prêt en cas de réaction</h2>
+  <div class="grid">
+    <div class="card tint bad-f"><h3>La trousse d’urgence</h3><p>Toujours sur soi, selon la prescription médicale :</p><ul><li>stylo auto-injecteur d’<b>adrénaline</b></li><li>antihistaminique</li><li>corticoïde oral</li></ul></div>
+    <div class="card"><h3>L’entourage</h3><p>Famille, enseignants et collègues connaissent la conduite à tenir.</p></div>
+    <div class="card"><h3>La carte ou le bracelet</h3><p>Il mentionne les substances à éviter.</p></div>
+    <div class="card"><h3>À l’école</h3><p>Un <b>PAI</b> (projet d’accueil individualisé) sécurise les repas à la cantine.</p></div>
+  </div>
+  <p class="note"><span>Suivi <b>annuel</b> recommandé avec un allergologue et un nutritionniste. Lait et œuf : l’allergie peut disparaître, des tests réguliers le vérifient. Toute réintroduction se fait sous <b>contrôle médical</b>.</span></p>
+</section>
+
+<section id="intolerance" data-name="L’intolérance" hidden>
+  <p class="lead">Pas d’erreur immunitaire ici, mais un dysfonctionnement <b>digestif, enzymatique ou métabolique</b>.</p>
+
+  <h2 class="sec">Quatre origines <small>Touchez une cause</small></h2>
+  <div id="org"></div>
+
+  <h2 class="sec">Le lactose, pas à pas</h2>
+  <div class="pipe p4 lai">
+    <div class="stn"><h4>Lactase insuffisante</h4><p>Sa production diminue fortement après l’enfance.</p></div>
+    <div class="stn"><h4>Lactose non digéré</h4><p>Il n’est pas scindé en glucose et galactose.</p></div>
+    <div class="stn"><h4>Côlon</h4><p>Les bactéries le font fermenter : gaz et acides.</p></div>
+    <div class="stn key"><h4>Inconfort</h4><p>Ballonnements, douleurs, flatulences, diarrhées.</p></div>
+  </div>
+
+  <h2 class="sec">Les signes</h2>
+  <div class="g2">
+    <div class="card tint glu"><h3>Digestifs</h3><ul><li>Ballonnements, flatulences, borborygmes (bruits intestinaux)</li><li>Douleurs ou crampes après le repas</li><li>Diarrhée, parfois en alternance avec une constipation</li><li>Nausées, sensation de lourdeur</li></ul><p>Souvent <b>plusieurs heures</b> après, et proportionnels à la dose.</p></div>
+    <div class="card tint min"><h3>Extra-digestifs</h3><ul><li>Fatigue chronique, maux de tête, troubles de la concentration</li><li>Douleurs articulaires ou musculaires</li><li>Éruptions légères ou rougeurs</li></ul><p>Subjectifs et variables : le diagnostic devient plus difficile.</p></div>
+  </div>
+
+  <h2 class="sec">Quelle substance ? <small>Exercice</small></h2>
+  <div id="int-quiz"></div>
+
+  <h2 class="sec">Le cas du gluten</h2>
+  <div class="g2">
+    <div class="card bad"><h3>Maladie cœliaque</h3><p>Forme particulière, à la frontière de l’immunologie : une maladie <b>auto-immune</b> chez des personnes génétiquement prédisposées. L’intestin grêle s’enflamme, ses <b>villosités s’atrophient</b>, les nutriments passent mal.</p><p>Diarrhée chronique, amaigrissement, fatigue, anémie, carences. Régime strict sans gluten <b>à vie</b>.</p></div>
+    <div class="card tint glu"><h3>Sensibilité non cœliaque</h3><p>Inconfort digestif <b>sans</b> lésion intestinale ni réaction auto-immune.</p></div>
+  </div>
+</section>
+
+<section id="gerer" data-name="Gérer l’intolérance" hidden>
+  <p class="lead">On ne supprime pas tout : on cherche le <b>seuil de tolérance</b> de chacun, pour garder plaisir et variété.</p>
+
+  <h2 class="sec">Éviction puis réintroduction <small>Faites le test</small></h2>
+  <div class="card glu">
+    <p><b>1.</b> L’aliment suspect est supprimé pendant <b>2 à 4 semaines</b>. Les symptômes…</p><div id="ev1"></div>
+    <div id="ev2-bloc"><p style="margin-bottom:6px"><b>2.</b> On réintroduit par petites doses croissantes. Les symptômes…</p><div id="ev2"></div></div>
+    <div class="result" id="ev" aria-live="polite"></div>
+  </div>
+  <p>Une méthode simple, non invasive et utile en pratique diététique. Elle aide aussi à trouver la quantité tolérée, sans éviction excessive. L’interrogatoire vient avant : habitudes, nature des symptômes, fréquence, délai, lien avec certains aliments.</p>
+
+  <h2 class="sec">Les tests utiles <small>Selon la substance</small></h2>
+  <div id="tests"></div>
+  <div class="g2">
+    <div class="card bad"><h3>Dosages d’IgG</h3><p>Pas de valeur scientifique validée. Non recommandés par les autorités de santé : risque d’évictions inutiles et de carences. Il n’existe pas de test biologique spécifique reconnu de l’intolérance.</p></div>
+    <div class="card tint ink"><h3>Écarter d’autres causes</h3><ul><li>Syndrome de l’intestin irritable (SII)</li><li>Infection gastro-intestinale</li><li>Malabsorption liée au pancréas ou au foie</li></ul><p>D’où un <b>bilan médical complet</b> avant toute restriction.</p></div>
+  </div>
+
+  <h2 class="sec">Adapter l’alimentation <small>Choisissez le trouble</small></h2>
+  <div class="card good-f"><div id="pec-seg"></div><div id="pec" aria-live="polite"></div></div>
+
+  <h2 class="sec">Retrouver le confort digestif</h2>
+  <div class="grid">
+    <div class="card good"><h3>Fibres</h3><p>Les réintroduire progressivement.</p></div>
+    <div class="card good"><h3>Eau</h3><p>En boire régulièrement.</p></div>
+    <div class="card good"><h3>Flore intestinale</h3><p>Probiotiques, yaourts, aliments fermentés.</p></div>
+    <div class="card good"><h3>Stress</h3><p>Le gérer : il peut aggraver les symptômes.</p></div>
+  </div>
+</section>
+
+<section id="prevention" data-name="Prévenir" hidden>
+  <p class="lead">Agir au bon moment : <b>avant</b> la sensibilisation, <b>après</b> son installation, puis <b>dans la durée</b>.</p>
+
+  <h2 class="sec">Trois niveaux <small>Choisissez un niveau</small></h2>
+  <div class="card good-f"><div id="prev-seg"></div><div id="prev" aria-live="polite"></div></div>
+
+  <h2 class="sec">Prévention primaire : les premiers mois</h2>
+  <div class="g2">
+    <div class="card tint lai"><h3>L’allaitement maternel</h3><p>Exclusif les premiers mois, idéalement jusqu’aux <b>4 ou 6 mois</b> : le levier le plus documenté. Le lait maternel fait mûrir l’immunité intestinale.</p><ul><li><b>IgA</b> : protègent la muqueuse</li><li>Facteurs immunomodulateurs et anti-inflammatoires</li><li>Prébiotiques : microbiote équilibré</li></ul><p>Risque allergique élevé : allaitement encouragé aussi longtemps que possible. Si c’est impossible, les hydrolysats de protéines relèvent d’une décision médicale.</p></div>
+    <div class="card tint fl"><h3>Les aliments solides</h3><p>Introduire les allergènes <b>tôt et progressivement</b>, entre <b>4 et 6 mois</b>, favorise la tolérance orale. L’ancienne stratégie d’éviction prolongée est abandonnée.</p><ul><li>Ne pas trop retarder les principaux allergènes</li><li>Petites quantités, enfant en bonne santé</li><li>Formes cuites pour les premiers essais</li></ul><p>À cet âge, le système immunitaire est immature et très plastique : il apprend.</p></div>
+  </div>
+  <div class="card"><h3>Qui est à risque élevé ?</h3><p>Antécédents familiaux d’<b>atopie</b>, ou manifestations précoces chez l’enfant : eczéma, dermatite atopique.</p></div>
+  <h2 class="sec">Microbiote et environnement</h2>
+  <div class="pills good-f"><span>Allaitement maternel</span><span>Alimentation diversifiée, riche en fibres</span><span>Exposition environnementale modérée</span><span>Pas d’antibiotiques sans nécessité</span></div>
+  <p class="note"><span><b>L’hypothèse hygiéniste</b> : le but n’est pas l’asepsie, mais un équilibre entre hygiène et exposition.</span></p>
+
+  <h2 class="sec">Quel niveau de prévention ? <small>Exercice</small></h2>
+  <div id="prev-quiz"></div>
+
+  <h2 class="sec">Une affaire collective</h2>
+  <div class="g2">
+    <div class="card tint ink"><h3>L’entourage</h3><p>Famille, aidants, école, travail : ils préparent les repas, choisissent les aliments ou exposent au risque sans le vouloir. Ils doivent comprendre les contraintes.</p></div>
+    <div class="card tint ink"><h3>Les professionnels et le public</h3><p>Former la restauration, l’éducation et la santé. Mieux informer le grand public. Savoir lire l’étiquetage : voir le cours <a href="etiquetage.html">Étiquetage et repères</a>.</p></div>
+  </div>
+</section>
+</main>
+
+<script src="../assets/js/fiches.js?v=20261219a"></script>
+<script src="allergies.js?v=20261219a"></script>
+<script src="../memos/allergies.js?v=20261219a"></script>
+</body>
+</html>
